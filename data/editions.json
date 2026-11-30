@@ -1,5 +1,92 @@
 [
  {
+  "coverage": "Fri 27 – Mon 30 Nov",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:20:00+01:00",
+  "weekend": true,
+  "note": "No new heat news, EU legal acts or consultations in this window. EU Parliament environment and energy committees meet today (30 Nov).",
+  "overview": "A quiet weekend for EU climate and energy policy, with Spain's snap election the main political event. Other news centred on power grids, batteries and energy prices, plus a new study on flood risk in sinking coastal cities.",
+  "items": [
+   {
+    "date": "29 Nov",
+    "full": null,
+    "id": "spain-election-right-majority",
+    "importance": "notable",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/spain-election-right-sanchez-vox-party-5HjdnhY_2/"
+    },
+    "summary": "In Spain's snap election on Sunday, the conservative People's Party won about 134 of 350 seats, the Socialists 115 and the far-right Vox 53 (with about 92% of votes counted). Together, the People's Party and Vox have more than the 176 seats needed for a majority. Prime Minister Pedro Sánchez admitted defeat, and talks on a new government come next.",
+    "title": "Spain's election: conservatives and far right win a majority",
+    "why": "Spain has pushed for renewables and climate ambition in EU talks, so a new government could change its position on EU climate and energy laws that affect cities."
+   },
+   {
+    "date": "27 Nov",
+    "full": {
+     "label": "Joint appeal on the distribution grid package (German, PDF)",
+     "url": "https://www.wind-energie.de/fileadmin/datensaetze/dokumente/publikationen/verbandsdokument/2026/20261126_Verb%C3%A4ndeappell_Verteilnetzpaket.pdf"
+    },
+    "id": "germany-distribution-grid-appeal",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/germany-should-focus-efficient-use-and-expansion-distribution-grids-power-industry-alliance"
+    },
+    "summary": "Fourteen German business and energy associations, including the renewables federation BEE, asked the government to use local (distribution) power grids better and expand them faster. Their ideas include flexible grid fees for industry, letting customers briefly use more than their agreed connection size, and planning land for substations early. The economy ministry has promised a draft distribution grid package by the end of the year.",
+    "title": "German energy groups call for faster growth of local power grids",
+    "why": "Local grids are often run by municipal utilities, and delays there hold back heat pumps, EV charging and batteries in cities."
+   },
+   {
+    "date": "26 Nov",
+    "full": null,
+    "id": "ember-italy-batteries",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Ember",
+     "url": "https://ember-energy.org/latest-insights/energy-storage-can-help-cut-italys-power-prices/"
+    },
+    "summary": "Think tank Ember and two Italian partners found that solar or wind power stored in batteries and used in the evening could cost about €106–122 per megawatt-hour, compared with about €210 for power from gas plants. Batteries met only 2.8% of Italy's evening peak demand in early 2026, while fossil fuels still met about 40%. A new national auction for battery storage took place on 24 November.",
+    "title": "Batteries could cut Italy's evening power prices by up to half",
+    "why": "Evening price peaks set by gas hit households hardest, so storage can help keep bills down and reduce energy poverty."
+   },
+   {
+    "date": "27 Nov",
+    "full": null,
+    "id": "poland-gas-price-cap-2027",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire – Dispatch from Poland",
+     "url": "https://www.cleanenergywire.org/news/dispatch-poland-november-26"
+    },
+    "summary": "A draft Polish law would keep 2027 gas prices close to 2026 levels for households, schools and other non-commercial users, at a cost of about €1.39 billion. The government is also thinking about freezing electricity prices and is pushing the EU to delay the new carbon price on heating and fuel (ETS2). Poland's president could still veto the gas bill.",
+    "title": "Poland plans to cap household gas prices again in 2027",
+    "why": "Price caps protect households in the short term, but they also affect how quickly cities can move away from gas heating, and EU energy chief Dan Jørgensen says such support should be temporary and targeted."
+   },
+   {
+    "date": "27 Nov",
+    "full": {
+     "label": "Science Advances paper: Sinking cities – latent flood risk in Africa's coastal megacities",
+     "url": "http://www.science.org/doi/10.1126/sciadv.aeh6538"
+    },
+    "id": "africa-sinking-megacities-floods",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050"
+    },
+    "summary": "A study in the journal Science Advances used thousands of satellite images to measure how fast land is sinking in 20 large African coastal cities. Combined with sea level rise, more than seven million people could be exposed to flooding by mid-century, with Lagos and Alexandria most at risk. The authors note this is a worst case that ignores existing flood defences.",
+    "title": "Sinking land raises flood risk for seven million people in African coastal cities",
+    "why": "It shows that cities must plan for sinking ground as well as rising seas, which matters for coastal cities in Europe too."
+   }
+  ]
+ },
+ {
   "coverage": "Thu 26 – Fri 27 Nov",
   "date": "2026-11-27",
   "generatedAt": "2026-11-27T07:05:00+01:00",
