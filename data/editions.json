@@ -1,5 +1,121 @@
 [
  {
+  "coverage": "Mon 30 Nov – Tue 1 Dec",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:25:00+01:00",
+  "weekend": false,
+  "note": "A quiet day: no new EU laws, major reports or new city funding calls were published in the window.",
+  "overview": "EU transport ministers pushed back against widening the EU carbon market to more flights and ships, ahead of a decision by environment ministers on 11 December. The Commission is expected to present new rules on gas and electricity supply security on Wednesday, and has opened a call for evidence on urban wastewater costs.",
+  "items": [
+   {
+    "date": "30 Nov",
+    "full": null,
+    "id": "transport-council-ets-aviation-maritime",
+    "importance": "high",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/13993/8/france-and-malta-oppose-extending-scope-of-ets-to-aviation-and-maritime-sectors-gaining-broad-support"
+    },
+    "summary": "At a meeting in Brussels, many EU transport ministers opposed the Commission's plan to extend the EU Emissions Trading System (ETS, the EU carbon market) to more flights and ships. France proposed not covering flights that leave the European Economic Area, and a broad group of countries backed it; Malta and others prefer to tighten the existing shipping rules instead of widening them. Environment ministers are expected to agree the Council's position on the ETS revision on 11 December.",
+    "title": "Transport ministers resist wider carbon pricing for flights and ships",
+    "why": "The final shape of the carbon market affects how much money flows into EU climate funds that support cities, and how much port and airport cities can expect transport emissions to fall."
+   },
+   {
+    "date": "30 Nov",
+    "full": null,
+    "id": "energy-security-proposal-2-dec",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Renewable Energy Magazine",
+     "url": "https://www.renewableenergymagazine.com/panorama/gas-demand-reduction-must-be-the-foundation-20261130"
+    },
+    "summary": "The European Commission is expected to publish a proposal on 2 December that merges the EU's gas supply security rules with its rules on preparing for electricity crises. Ahead of the proposal, the NGO network Climate Action Network (CAN) Europe called for a binding target to cut gas use by 7–8% a year and a cap of about 190 billion cubic metres of fossil gas use by 2030.",
+    "title": "New EU rules on gas and electricity supply security expected on Wednesday",
+    "why": "Supply security rules decide who is protected in an energy crisis and how much weight goes to saving energy, which matters for city heating plans, public buildings and households in energy poverty."
+   },
+   {
+    "date": "30 Nov",
+    "full": {
+     "label": "Have Your Say: exemption from extended producer responsibility (urban wastewater)",
+     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17993-Exemption-from-extended-producer-responsibility-concerning-urban-wastewater-treatment_en"
+    },
+    "id": "uwwtd-epr-call-for-evidence",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/13993/28/urban-wastewater-european-commission-consults-on-criteria-for-exemption-from-extended-producer-responsibility-epr"
+    },
+    "summary": "The Commission opened a call for evidence on when producers of medicines and cosmetics can be exempted from paying for the extra treatment of urban wastewater. Under the revised urban wastewater law, these producers must cover at least 80% of the cost of new treatment steps that remove tiny pollutants, to be rolled out by 2045. Comments are open until 6 January 2027, and a decision is expected by mid-2027.",
+    "title": "Commission asks for views on who pays for cleaner urban wastewater",
+    "why": "Broad exemptions would leave more of the cost with municipal water utilities and local taxpayers, so cities and their utilities have a direct interest in responding."
+   },
+   {
+    "date": "29 Nov",
+    "full": {
+     "label": "Study in Frontiers in Horticulture",
+     "url": "https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2026.1933992/full"
+    },
+    "heat": true,
+    "id": "geisenheim-agrivoltaics-riesling",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Euronews Green",
+     "url": "https://www.euronews.com/2026/11/29/europes-wines-are-losing-their-zing-could-solar-panels-help-preserve-their-flavour"
+    },
+    "summary": "A three-year study by Geisenheim University in Germany's Rheingau region found that Riesling grapes grown under moving solar panels ripened more slowly, kept their acidity and suffered less sunburn and rot. The trade-off was a 44% smaller harvest in the cloudy year 2024, which electricity sales could help offset. The test installation cost €350,000, and a cheaper version is now being tested.",
+    "title": "German study: solar panels over vineyards protect grapes from heat",
+    "why": "Shading that also produces power is one option for rural municipalities and wine regions looking to adapt farming to heat while adding local renewable energy."
+   },
+   {
+    "date": "28 Nov",
+    "full": null,
+    "id": "plugin-hybrid-utility-factor-freeze",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/13993/7/plug-in-hybrids-european-commission-takes-lead-on-automotive-package-by-proposing-a-freeze-on-utility-factors-until-2030"
+    },
+    "summary": "The Commission proposed to delay a stricter way of estimating how much plug-in hybrid cars drive on electricity, which feeds into their official CO2 figures. The 2025 values would stay in place for cars with at least 80 km of electric range, applied back to 29 November. Environmental groups and some legal experts say this gets ahead of talks between Parliament and member states on the wider car package.",
+    "title": "Commission keeps lenient CO2 counting for plug-in hybrids",
+    "why": "Official CO2 figures that look better than real-world use make it harder for cities to plan for cleaner air and lower transport emissions."
+   },
+   {
+    "date": "29 Nov",
+    "full": null,
+    "id": "rhine-climate-adaptation",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "deutschland.de",
+     "url": "https://www.deutschland.de/en/news/environment-minister-calls-for-changes-to-the-rhine"
+    },
+    "summary": "Federal Environment Minister Carsten Schneider said the Rhine must adapt to climate-driven low water so freight shipping can continue. He prefers restoring side channels and using floodplains to store water over deepening large parts of the river. He wants federal states to spend a large share of their money from the €100 billion special fund on water infrastructure.",
+    "title": "German environment minister wants more room for the Rhine instead of deeper channels",
+    "why": "Combining flood protection and water storage along rivers is work that falls largely on riverside towns and regions, and may open up funding for local water projects."
+   },
+   {
+    "date": "30 Nov",
+    "full": null,
+    "id": "te-port-pollution-electrification",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "Euronews Green",
+     "url": "https://www.euronews.com/2026/11/30/europes-most-toxic-ports-revealed-could-electrification-clean-them-up"
+    },
+    "summary": "An analysis of Europe's 100 largest ports by the campaign group Transport & Environment estimates that pollution from ships at berth causes €2.5 billion a year in health and environmental damage. Rotterdam (€350 million), Antwerp (€220 million), Marseille and Hamburg are most affected. EU rules will require large container ships, ferries and cruise ships to use shore power from 2030, but tankers and many cargo ships are not covered.",
+    "title": "Docked ships cause €2.5 billion in pollution damage a year, study finds",
+    "why": "Port cities carry most of this air pollution, and the study supports the case for shore power and charging investments in local ports."
+   }
+  ]
+ },
+ {
   "coverage": "Fri 27 – Mon 30 Nov",
   "date": "2026-11-30",
   "generatedAt": "2026-11-30T07:20:00+01:00",
