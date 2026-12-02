@@ -1,5 +1,127 @@
 [
  {
+  "coverage": "Tue 1 – Wed 2 Dec",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T07:10:00+01:00",
+  "weekend": false,
+  "note": "Quiet day for funding calls and consultations; no new deadlines found.",
+  "overview": "EU negotiators agreed new rules for planning Europe's cross-border energy networks and a wider carbon border levy, and the Commission presents new energy security rules today. In Germany, the governing parties reached a draft deal on renewable support and grid connections, while new research links climate change to the strong El Niño now driving record global temperatures.",
+  "items": [
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "Legislative procedure file 2025/0399(COD)",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0399(COD)"
+    },
+    "id": "ten-e-grids-deal",
+    "importance": "high",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "European Parliament press room",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49177/deal-on-new-eu-energy-infrastructure-rules-to-lower-energy-prices"
+    },
+    "summary": "Negotiators from the European Parliament and EU governments agreed early on 2 December to update the rules for trans-European energy infrastructure (known as TEN-E). The deal aims for more transparent, EU-wide network planning, faster permits for key projects and better use of existing grid capacity; the Commission will also study whether to create an independent European system planner. Parliament's industry and energy committee votes early next year, followed by final approval by both institutions.",
+    "title": "EU deal on new rules for planning Europe's energy networks",
+    "why": "This is one of the two core laws of the European Grids Package, so it shapes how fast new power lines reach regions; the press release says nothing specific on local grids or local authorities, which is worth checking in the final text."
+   },
+   {
+    "date": "1 Dec",
+    "full": null,
+    "id": "cbam-extension-deal",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Eunews",
+     "url": "https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/"
+    },
+    "summary": "The European Parliament and EU governments reached a provisional deal to extend the carbon border adjustment mechanism (CBAM), a charge on the emissions in imported goods, to 417 more products made with steel and aluminium, such as screws, pipes, radiators, household appliances and metal furniture. The new rules start on 1 January 2028, with goods sold online directly to consumers following from 1 July 2028. The deal still needs approval by Parliament's environment committee, the full Parliament and EU governments.",
+    "title": "EU agrees to widen its carbon charge on imports to 417 more products",
+    "why": "Cities buying radiators, pipes or street furniture through public tenders may see price effects on imported metal goods from 2028."
+   },
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "Local Alliance energy security briefing (PDF)",
+     "url": "https://energy-cities.eu/wp-content/uploads/2026/12/Local-Alliance-Energy-Security-Briefing.pdf"
+    },
+    "id": "energy-security-framework-today",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/13994/6/european-commission-about-to-unveil-revised-energy-security-framework-and-nuclear-fusion-strategy"
+    },
+    "summary": "The European Commission is due to present a revised energy security framework on 2 December, replacing the separate EU rules on gas supply security (2017) and electricity risk preparedness (2019), together with a strategy on nuclear fusion. Ahead of the launch, the Local Alliance of city networks, in a briefing shared by Energy Cities, said the EU keeps paying for crises instead of lasting fixes and that the strategy lacks a local dimension, such as local energy production and local flexibility.",
+    "title": "Commission presents new energy security rules today; cities ask for a local role",
+    "why": "The new rules will set how crises are prepared for and managed; city networks want municipalities to be part of that planning rather than left out."
+   },
+   {
+    "date": "1 Dec",
+    "full": null,
+    "id": "germany-eeg-grid-package-deal",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Photon",
+     "url": "https://www.photon.info/news/einigung-bei-eeg-und-netzpaket-verkuendet-verguetung-fuer-kleine-pv-anlagen-bleibt-alternative-zum-redispatch-vorbehalt-geplant/"
+    },
+    "summary": "Lawmakers of Germany's governing parties (CDU/CSU and SPD) outlined a deal on the Renewable Energy Sources Act (EEG) and a grid connection package. Small rooftop solar systems would keep a fixed feed-in payment, but only for five years before switching to market-based payments; a planned rule letting grid operators curtail new wind and solar plants without limits would be replaced by connection caps in regions with heavy curtailment, and a new tender segment for citizen energy parks is planned. The deal still needed the backing of both parliamentary groups, and many details were not yet published.",
+    "title": "German coalition reaches draft deal on renewables support and grid connections",
+    "why": "The final law decides how attractive rooftop solar and community energy projects remain for households, municipal utilities and energy communities in Germany."
+   },
+   {
+    "date": "1 Dec",
+    "full": {
+     "label": "Grid operators' announcement (50Hertz, German)",
+     "url": "https://www.50hertz.com/de/News/Details/18560/abschluss-des-ersten-reifegradverfahrens-uenb-vergeben-bundesweit-54-neue-netzanschluesse-fuer-grossverbraucher"
+    },
+    "id": "germany-grid-connections-23gw",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/germanys-grid-operators-grant-23-gw-new-connections-mostly-batteries-and-data-centres"
+    },
+    "summary": "Germany's four transmission grid operators offered connections to 54 large projects with 23 gigawatts in total: 12.4 GW for batteries and 5.6 GW for data centres, plus hydrogen plants and industry. Only about 15% of the 156 GW that applied succeeded under a new ranking that judges how ready projects are, replacing first come, first served. The operators call for reserved capacity for industry and new businesses.",
+    "title": "German grid operators offer 23 GW of new connections, mostly batteries and data centres",
+    "why": "Large data centres and batteries now compete with industry and local needs for scarce grid capacity, a growing issue for regional and city energy planning."
+   },
+   {
+    "date": "1 Dec",
+    "full": {
+     "label": "Sengupta et al. (2026), Environmental Research Letters",
+     "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1"
+    },
+    "id": "el-nino-climate-change-study",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+    },
+    "summary": "A study in Environmental Research Letters finds that global warming made an El Niño as strong as the one forecast for 2026–27 about 6.5 times more likely and 0.61°C stronger. El Niño is a natural warming of the tropical Pacific that raises global temperatures; this one is forecast to be the strongest on record. Independent experts called the method sound but warned against overconfident conclusions, as the study uses forecasts rather than the observed event.",
+    "title": "Climate change made this year's strong El Niño 6.5 times more likely",
+    "why": "A strong El Niño usually pushes global temperatures higher into the following year, so extreme weather planning for 2027 should expect more record-breaking conditions."
+   },
+   {
+    "date": "2 Dec",
+    "full": null,
+    "heat": true,
+    "id": "australia-early-summer-heatwave",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628"
+    },
+    "summary": "Australia's summer began with a heatwave bringing temperatures up to 14°C above December averages, 40°C in every mainland state and up to 46°C inland. Severe to extreme heat is forecast for eastern New South Wales, with Sydney's western suburbs above 40°C on Friday, and some outback towns may not cool below 30°C at night. Relief for southern coasts is expected by the weekend, but inland heat lasts into next week.",
+    "title": "Severe heatwave hits Australia days into summer",
+    "why": "Australia rates heatwaves by their effect on health and stresses hot nights, two practices European heat action plans can learn from."
+   }
+  ]
+ },
+ {
   "coverage": "Mon 30 Nov – Tue 1 Dec",
   "date": "2026-12-01",
   "generatedAt": "2026-12-01T07:25:00+01:00",
