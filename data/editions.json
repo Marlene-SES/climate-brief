@@ -1,5 +1,113 @@
 [
  {
+  "coverage": "Wed 2 – Thu 3 Dec",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T07:20:00+01:00",
+  "weekend": false,
+  "note": "Quiet day for official climate news; no new consultations or funding calls for cities found in the window.",
+  "overview": "The European Commission proposed new energy security rules that drop the fixed EU target for filling gas storage and bring gas and electricity crisis planning under one law. A new EU report on the state of Europe's cities flags heat stress and flooding as growing risks, while debates in Germany focus on heat pumps and wind energy targets.",
+  "items": [
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "Proposal for a regulation on energy security in electricity and gas, COM(2026) 1150",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16792-2026-INIT/en/pdf"
+    },
+    "id": "eu-energy-security-package",
+    "importance": "high",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/13995/2/european-commission-revises-energy-security-framework-to-better-address-climate-and-geopolitical-challenges"
+    },
+    "summary": "On 2 December the European Commission proposed one new regulation that merges the separate rules on gas supply security and on electricity crisis preparation. The common target to fill gas storage to 90% will end after 2027; gas suppliers would instead be responsible for securing enough supply, and new energy infrastructure would have to consider physical, cyber and climate risks from the planning stage. The proposals also replace the old emergency oil stocks rules with a wider 'liquid fuels' framework and now go to the European Parliament and EU governments.",
+    "title": "Commission proposes new EU energy security rules and ends the fixed gas storage target",
+    "why": "Local energy plans, grids and heating networks may need to show how they handle climate and cyber risks, and national crisis plans will set how gas and power are shared in an emergency."
+   },
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "The State of European Cities Report 2026",
+     "url": "https://regions-and-cities.ec.europa.eu/cities-portal/state-cities-report_en"
+    },
+    "heat": true,
+    "id": "jrc-state-of-european-cities-2026",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "Joint Research Centre",
+     "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/eu-cities-drive-growth-face-higher-housing-costs-and-climate-risks-2026-12-02_en"
+    },
+    "summary": "The European Commission's Joint Research Centre (JRC) published the State of European Cities Report 2026, which will be presented in Brussels on 4 December. It finds that metropolitan regions produced 71% of EU economic output in 2023, that housing in capital cities has not kept up with household growth, and that cities suffer stronger heat stress than rural areas because of the urban heat island effect (built-up areas holding heat). More than two-thirds of EU cities have committed to cutting emissions and adapting to climate change.",
+    "title": "EU report: cities drive growth but face high housing costs, heat stress and flooding",
+    "why": "The report gives cities official EU data to back their case for funding on heat protection, flood defence and affordable housing."
+   },
+   {
+    "date": "2 Dec",
+    "full": null,
+    "id": "eu-fusion-strategy",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/13995/2/european-commission-revises-energy-security-framework-to-better-address-climate-and-geopolitical-challenges"
+    },
+    "summary": "Together with the energy security rules, the Commission presented a strategy that aims to make the EU the first to sell power from nuclear fusion. It plans a set of rules by 2030 so the first fusion plants can be built, two new pilot facilities by 2030, and a public-private partnership backed by €77 million from the EU's nuclear research programme (Euratom). A dedicated working group will start in 2027.",
+    "title": "EU presents its first strategy to bring fusion energy to market",
+    "why": "Fusion will not help local climate targets this decade, so cities still need to rely on renewables, efficiency and heat networks."
+   },
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "Beyond Fossil Fuels: Big Tech/Big Threat report",
+     "url": "https://beyondfossilfuels.org/wp-content/uploads/2026/12/BigTechBigThreat_BFF_Report_1.pdf"
+    },
+    "id": "data-centres-energy-bills-study",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/02/europes-data-centre-boom-could-add-the-equivalent-of-spains-entire-electricity-demand"
+    },
+    "summary": "A report by the campaign group Beyond Fossil Fuels estimates that the EU plan to triple data centre capacity could add about €73 billion in energy costs, including around €29 billion for extra electricity grids between 2027 and 2032. It says data centres could use as much power each year as all of Spain, and even green-powered ones could take about 44% of new wind and solar output expected in 2032. These are the group's own projections; members of the European Parliament can propose changes to the planned Cloud and AI Development Act until 10 December.",
+    "title": "Campaign group says EU data centre boom could add €73 billion to energy costs",
+    "why": "Cities and regions that host data centres face questions about grid space, local energy prices and how to use waste heat."
+   },
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "Ariadne report and press release (German)",
+     "url": "https://ariadneprojekt.de/pressemitteilung/neuer-ariadne-report-waermepumpen-vergroessern-ihren-vorsprung-aber-wenig-zustimmung-zum-neuen-heizungsgesetz/"
+    },
+    "id": "germany-heat-pumps-ariadne",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/heat-pump-installations-extend-lead-over-boilers-germany-survey"
+    },
+    "summary": "A survey of about 15,000 home-owning households by the state-backed Ariadne research project found that just over 60% of those who installed a new heating system in 2026 chose a heat pump, up from 53% in 2025. Fewer households replaced their heating overall, and almost three in four homes were still heated with gas or oil in 2025. Only 18% supported the government's reworked heating law, while 43% opposed it.",
+    "title": "Germany: heat pumps now chosen in six of ten heating replacements",
+    "why": "Municipal heat planning in Germany can count on growing demand for heat pumps, but weak support for the law means local advice and clear plans matter."
+   },
+   {
+    "date": "2 Dec",
+    "full": null,
+    "id": "saxony-wind-targets",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/saxony-pushing-back-germanys-wind-energy-expansion-targets"
+    },
+    "summary": "Saxony's leader Michael Kretschmer wants the federal government to lower the rule that each German state must set aside 2% of its land for onshore wind by 2032, with 1.3% due by the end of 2027. Saxony has so far set aside only 0.3%, and 48 local citizens' groups oppose new turbines. This is only a proposal; any change would need a federal decision.",
+    "title": "German state of Saxony wants to cut national targets for wind energy land",
+    "why": "Uncertainty about land targets can slow local wind projects and municipal or community energy plans in Germany."
+   }
+  ]
+ },
+ {
   "coverage": "Tue 1 – Wed 2 Dec",
   "date": "2026-12-02",
   "generatedAt": "2026-12-02T07:10:00+01:00",
