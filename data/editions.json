@@ -1,5 +1,137 @@
 [
  {
+  "coverage": "Thu 3 – Fri 4 Dec",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:10:00+01:00",
+  "weekend": false,
+  "note": "Quiet day for new EU legislation after Wednesday's energy security and grids announcements.",
+  "overview": "Heat dominates the day: France confirmed 2026 as its hottest year on record, and the World Meteorological Organization said the record El Niño will last until at least March 2027. In Germany, the cabinet approved a fresh start for stalled offshore wind sites and a fuel price cap, while an EU consultation on data centre standards closes in ten days.",
+  "items": [
+   {
+    "date": "3 Dec",
+    "full": null,
+    "heat": true,
+    "id": "france-hottest-year-2026",
+    "importance": "high",
+    "section": "adaptation",
+    "top": true,
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/france-logs-its-hottest-year-on-record-in-2026-with-fires-and-heatwaves"
+    },
+    "summary": "French officials said 2026 was the hottest year ever measured in France, with an average of 15°C, or 3.3°C above pre-industrial levels. Early and repeated summer heatwaves led to nearly 8,000 extra deaths (provisional figures), about 100,000 hectares of forest burned, and some nuclear reactors cut output because rivers were too warm. The government plans for 2.7°C of warming by 2050 and 4°C by 2100.",
+    "title": "France confirms 2026 as its hottest year on record",
+    "why": "Many homes, schools and hospitals were not built for this heat, so cities face growing pressure to cool public buildings, protect vulnerable people and prepare heat plans well before summer."
+   },
+   {
+    "date": "3 Dec",
+    "full": {
+     "label": "WMO El Niño/La Niña Update, November 2026",
+     "url": "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026"
+    },
+    "heat": true,
+    "id": "wmo-el-nino-until-march-2027",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "World Meteorological Organization",
+     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+    },
+    "summary": "The World Meteorological Organization (WMO) says the current El Niño, a natural warming of the Pacific Ocean, is the strongest since modern records began in 1950. It expects El Niño conditions almost certainly through March 2027, with a 90% chance for February to April and 80% for March to May. Above-normal temperatures are likely over almost all land areas from December to February, raising the risk of heat extremes.",
+    "title": "Record El Niño will last until at least March 2027, UN weather agency says",
+    "why": "El Niño's warming effect on global temperatures usually comes with a delay, so local governments should expect 2027 to bring more heat and extreme weather and plan budgets and emergency preparations accordingly."
+   },
+   {
+    "date": "closes 14 Dec",
+    "full": {
+     "label": "Have Your Say: Data centres in Europe – minimum performance standards",
+     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19293-Data-centres-in-Europe-minimum-performance-standards_en"
+    },
+    "id": "data-centres-standards-consultation-closing",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "European Commission, DG Energy",
+     "url": "https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en"
+    },
+    "summary": "The European Commission's public consultation on minimum performance standards for data centres closes on 14 December. It covers energy use, impacts on electricity grids, carbon emissions and water use. The answers will feed into a legal proposal planned for spring 2027 (second quarter).",
+    "title": "Ten days left to comment on EU minimum standards for data centres",
+    "why": "Cities and regions deal with data centres' demands on local grids, water and land, so this is a direct chance to ask for rules on waste-heat reuse, local transparency and grid planning."
+   },
+   {
+    "date": "3 Dec",
+    "full": null,
+    "id": "germany-offshore-wind-site-return",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/germany-let-oil-majors-hand-back-offshore-wind-sites-plans-new-tender"
+    },
+    "summary": "The German cabinet approved a one-time option for developers to return offshore wind sites they won in 2023 and 2024 but no longer want to build, such as those bought by TotalEnergies and BP for a combined €12.6 billion. Returned sites will go into special new tenders, and existing projects can spread their payments over a longer time. The draft change to the Offshore Wind Energy Act now goes to parliament.",
+    "title": "Germany lets developers hand back stalled offshore wind sites",
+    "why": "Offshore wind is key to Germany's 70 GW target for 2045; getting stalled projects moving again affects future clean power supply and prices for municipal utilities and local heat and transport plans."
+   },
+   {
+    "date": "3 Dec",
+    "full": null,
+    "id": "germany-fuel-price-cap",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/german-cabinet-agrees-fuel-price-cap-would-save-drivers-15-euros-year-economists"
+    },
+    "summary": "Germany's cabinet approved a temporary daily maximum price for petrol and diesel, to follow a fuel tax cut that ends in 2026. States may set a lower cap, and motorway stations may charge up to 35 cents more per litre. Economists estimate a typical driver would save only €10–15 a year; parliament still has to approve it, and it could start in January for three months.",
+    "title": "German cabinet agrees fuel price cap for petrol stations",
+    "why": "Transport is the sector furthest from Germany's climate targets, and economists warn that price caps weaken the signal to use less fuel; direct support for car-dependent households is one alternative they suggest."
+   },
+   {
+    "date": "3 Dec",
+    "full": null,
+    "heat": true,
+    "id": "hong-kong-december-heat-record",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/hong-kong-swelters-through-hottest-december-day-on-record"
+    },
+    "summary": "The Hong Kong Observatory measured 28.9°C on 3 December, the highest December temperature since records began in 1884. It follows the territory's warmest autumn on record and an all-time high of 36.9°C in August. Forecasters link the warmth to climate change and the very strong El Niño.",
+    "title": "Hong Kong records its hottest December day since 1884",
+    "why": "Record heat outside the usual summer season shows that city heat plans and cooling support may need to cover longer parts of the year."
+   },
+   {
+    "date": "3 Dec",
+    "full": null,
+    "id": "norway-tonstad-data-centre-paused",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre"
+    },
+    "summary": "The regional state administrator withdrew approval for the Tonstad data centre in Sirdal, southern Norway, saying it skipped the full planning process and proper impact checks. Complaints pointed to endangered eagle owls in the area. The municipality must now decide whether to seek a new approval, which could delay the project by months.",
+    "title": "Norway pauses €2.4 billion AI data centre over planning gaps and protected owls",
+    "why": "The case shows that local planning decisions on large data centres can be overturned if nature and impact assessments are rushed, a lesson for municipalities courting such investments."
+   },
+   {
+    "date": "30 Nov",
+    "full": null,
+    "id": "cor-funding-alert-november",
+    "importance": "notable",
+    "section": "funding",
+    "source": {
+     "name": "European Committee of the Regions",
+     "url": "https://cor.europa.eu/en/news/green-deal-funding-alert-november-2026"
+    },
+    "summary": "The European Committee of the Regions' November funding alert lists two new calls linked to climate risks. A Horizon Europe 'bridging' call on bringing climate preparedness and resilience solutions to market closes on 16 January 2027 and will fund three projects of €5–20 million each. A call from the European Partnership for Resilient Cultural Heritage takes first-stage proposals until 11 January 2027.",
+    "title": "New EU calls on climate resilience: deadlines in January 2027",
+    "why": "Cities and regions can join these projects as partners or test sites for resilience solutions, including protecting historic centres from climate impacts."
+   }
+  ]
+ },
+ {
   "coverage": "Wed 2 – Thu 3 Dec",
   "date": "2026-12-03",
   "generatedAt": "2026-12-03T07:20:00+01:00",
