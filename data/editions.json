@@ -1,5 +1,143 @@
 [
  {
+  "coverage": "Fri 4 – Mon 7 Dec",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T07:15:00+01:00",
+  "weekend": true,
+  "note": "A quiet weekend for EU institutions. The European Parliament has no plenary session this week; EU environment ministers meet on 11 December.",
+  "overview": "New research puts the cost of this summer's heatwaves, droughts and floods in the EU at more than €110 billion, and early data suggest November was the first month ever more than 2°C warmer than before industrialisation. Gas storage in Europe is falling quickly as winter starts, and new studies look at blackout risk and the rapid growth of cooling demand.",
+  "items": [
+   {
+    "date": "3 Dec",
+    "full": {
+     "label": "Study (Communications Earth & Environment)",
+     "url": "https://www.nature.com/articles/s43247-026-04258-5"
+    },
+    "heat": true,
+    "id": "summer-2026-extremes-cost-eu",
+    "importance": "high",
+    "section": "adaptation",
+    "top": true,
+    "source": {
+     "name": "Science Media Centre Spain",
+     "url": "https://sciencemediacentre.es/en/extreme-weather-conditions-summer-2026-eu-will-cost-more-110000-million-euros"
+    },
+    "summary": "A peer-reviewed study in Communications Earth & Environment estimates that summer 2026 weather extremes could cost the EU more than €110 billion, with the biggest losses in France, Germany, Italy and Spain. Close to two-thirds of EU regions were hit by extremes, more than twice the share in 2025. Food prices in the euro area could rise by 0.3 to 0.8 percentage points up to May 2027.",
+    "title": "This summer's heat, drought and floods could cost the EU economy over €110 billion",
+    "why": "Most of the damage lands in regional economies, which gives cities and regions a strong financial case for heat and drought adaptation plans."
+   },
+   {
+    "date": "2 Dec",
+    "full": null,
+    "heat": true,
+    "id": "november-2026-above-2c",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "Anchorage Daily News (AP)",
+     "url": "https://www.adn.com/nation-world/2026/12/02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/"
+    },
+    "summary": "Preliminary daily data from the EU's Copernicus Climate Change Service show November 2026 was about 2.05°C warmer than the 1850–1900 average. That beats the previous monthly record, set in December 2023, by more than 0.25°C. Copernicus's monthly bulletin, which may adjust the figure, is due in early December.",
+    "title": "Early data: November was the first month more than 2°C warmer than pre-industrial times",
+    "why": "A single month above 2°C does not break the Paris Agreement, but it shows how fast extreme warmth is arriving and why local heat planning cannot wait."
+   },
+   {
+    "date": "4 Dec",
+    "full": {
+     "label": "IEA World Energy Outlook 2026",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2026"
+    },
+    "heat": true,
+    "id": "iea-weo-cooling-overtakes-heating",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
+    },
+    "summary": "A Carbon Brief analysis of the International Energy Agency's World Energy Outlook 2026 highlights that cooling is set to overtake heating in useful energy terms this year. Cooling is expected to drive over 40% of the growth in useful energy demand over the next decade, and electricity used for air conditioning could rise by about 1,700 terawatt-hours, roughly India's total use today. The report also says the oil and gas crisis around the Strait of Hormuz is speeding up the shift to electricity.",
+    "title": "International Energy Agency: demand for cooling is overtaking demand for heating",
+    "why": "Cities in Europe will need to plan for more summer electricity demand and for cooling that is efficient and fair, such as shading, green space and heat pumps that also cool."
+   },
+   {
+    "date": "4 Dec",
+    "full": null,
+    "id": "eu-gas-storage-fast-drawdown",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html"
+    },
+    "summary": "EU gas storage was 63% full on 3 December, compared with 74% a year earlier, according to Gas Infrastructure Europe data. Storage has fallen by nearly 12 percentage points in just over five weeks, and withdrawals have been above the five-year average since 20 November. The head of the International Energy Agency expects no shortages but warns prices could rise further.",
+    "title": "Europe is using up its stored gas at the fastest pace in a decade",
+    "why": "Higher gas prices hit households in energy poverty first, so local support schemes and advice services may face more demand this winter."
+   },
+   {
+    "date": "5 Dec",
+    "full": null,
+    "id": "joule-blackout-risk-study",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution"
+    },
+    "summary": "Researchers led by Forschungszentrum Jülich in Germany simulated billions of possible line failures and found that the risk of cascading blackouts rises sharply in the last stages of moving to wind and solar. New weak points appear around the North Sea. Spending about €1.1 to €2.5 billion more a year, around 2% on top of current spending, on batteries with grid-support electronics or more power lines could reduce the risk.",
+    "title": "Study: a fully clean power grid could face more chain-reaction blackouts unless Europe invests a little more",
+    "why": "Local storage and well-planned distribution grids, often run by municipal utilities, are part of keeping a renewable grid stable."
+   },
+   {
+    "date": "3 Dec",
+    "full": {
+     "label": "Commission press release",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
+    },
+    "id": "innovation-fund-if26-calls",
+    "importance": "notable",
+    "section": "funding",
+    "source": {
+     "name": "European Commission, DG Climate Action",
+     "url": "https://climate.ec.europa.eu/eu-action/eu-funding-climate-action/innovation-fund/calls-proposals_en"
+    },
+    "summary": "The European Commission has opened five new Innovation Fund calls paid for by EU carbon market revenues, with €5.2 billion in total. They cover net-zero technologies, small and medium-sized companies, shipping, a hydrogen auction and an auction for heat. Applications go through the EU Funding & Tenders portal.",
+    "title": "EU opens five Innovation Fund calls worth €5.2 billion, including an auction for clean industrial heat",
+    "why": "Mainly for companies, but local utilities and city partners in industrial heat or waste-heat projects can join consortia."
+   },
+   {
+    "date": "4 Dec",
+    "full": {
+     "label": "Destatis press release (German)",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html"
+    },
+    "id": "germany-q3-renewables-record",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/german-renewable-power-share-hits-third-quarter-high-coal-output-also"
+    },
+    "summary": "Preliminary figures from the federal statistics office Destatis show renewables made up 65.4% of electricity fed into the grid from July to September 2026, a record for that quarter. Wind (28.3%) and solar (26.4%) grew strongly, but coal output also rose by 15.8% while gas fell after price increases. Germany aims for 80% renewables in power use by 2030.",
+    "title": "Germany: renewables supply a record 65% of power in the third quarter, but coal use also rises",
+    "why": "Higher renewable shares help cities' climate plans, but rising coal use shows that local emission figures can still go up when gas becomes expensive."
+   },
+   {
+    "date": "6 Dec",
+    "full": null,
+    "id": "milan-torri-risorsa-renovation",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/06/a-15m-green-renovation-meet-the-milan-pensioners-who-heat-their-homes-with-rice-waste-and-"
+    },
+    "summary": "Four public housing towers with 187 flats in Milan's Barona district were renovated with insulation panels made from rice husks and straw, new windows and rooftop solar. The project started with a group of residents and was paid for through Italy's Superbonus tax scheme and the city's housing agency Aler; energy ratings rose from G to A. One resident estimates savings of up to €500 per flat, with an energy survey planned for 2027.",
+    "title": "Milan: residents of public housing towers lead a €15 million green renovation",
+    "why": "It shows how deep renovation of social housing, with residents involved from the start, can cut bills for low-income households."
+   }
+  ]
+ },
+ {
   "coverage": "Thu 3 – Fri 4 Dec",
   "date": "2026-12-04",
   "generatedAt": "2026-12-04T07:10:00+01:00",
