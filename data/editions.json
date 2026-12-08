@@ -1,5 +1,139 @@
 [
  {
+  "coverage": "Mon 7 – Tue 8 Dec",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:20:00+01:00",
+  "weekend": false,
+  "note": "A quiet start to the week for new EU calls and consultations; no new deadlines were found.",
+  "overview": "Members of the European Parliament's environment committee backed a plan to reform the EU carbon market after 2030, while EU governments moved towards weaker CO2 rules for new cars ahead of a ministers' meeting on 11 December. Elsewhere, an EU-funded report says proven technologies, not breakthroughs, will deliver climate neutrality, and early-summer heat hit Perth and Shanghai.",
+  "items": [
+   {
+    "date": "7 Dec",
+    "full": {
+     "label": "Press release (PDF)",
+     "url": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261204IPR49239/20261204IPR49239_en.pdf"
+    },
+    "id": "envi-ets-reform-vote",
+    "importance": "high",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "European Parliament press room",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/meps-reshape-commission-plan-for-eu-carbon-market-after-2030"
+    },
+    "summary": "The Parliament's environment committee voted 54 to 31 (2 abstentions) for its position on the EU Emissions Trading System, the EU's carbon market, after 2030. It sets a slightly steeper path for cutting the emissions cap, makes countries spend at least 75% of carbon market income on cutting emissions (the Commission proposed 50%), cuts the use of international carbon credits for 2036–2040 from 260 to 140 million, and brings waste incineration into the system from 2030. The full Parliament is due to vote at its December session (planned for 15 December), but some centre-right members want a different deal, and governments are also working on their position.",
+    "title": "Parliament committee backs reform of the EU carbon market after 2030",
+    "why": "More carbon market income earmarked for climate action could mean more national money for local projects, and adding waste incineration affects city-owned waste and district heating plants. The Commission must also look at stronger protection for vulnerable households under the new carbon price on heating and transport fuels by October 2027."
+   },
+   {
+    "date": "7 Dec",
+    "full": null,
+    "id": "council-car-co2-compromise",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push"
+    },
+    "summary": "The Irish Presidency of the Council of the EU (the body of national governments) has drafted a compromise that keeps a 90% cut in CO2 from new cars and vans by 2035, instead of 100%, and drops the need for carmakers to make up the remaining 10% with renewable fuels or low-carbon steel. Denmark, Sweden, Spain, the Netherlands, Luxembourg and Portugal warned against further weakening. EU ambassadors are asked to back the text, with a first agreement aimed for at the climate and environment ministers' meeting on 11 December.",
+    "title": "EU governments move towards weaker CO2 rules for new cars",
+    "why": "Looser car rules may slow the switch to electric vehicles, which affects city plans for clean air, charging points and local transport emissions."
+   },
+   {
+    "date": "7 Dec",
+    "full": {
+     "label": "Report (EU Publications Office)",
+     "url": "https://op.europa.eu/en/publication-detail/-/publication/7654fdb7-eec7-11f1-a9c0-01aa75ed71a1/language-en"
+    },
+    "id": "proven-technologies-climate-neutrality-report",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/proven-technologies-not-breakthroughs-drive-eu-climate-neutrality-report"
+    },
+    "summary": "A study for the European Commission led by research institutes including Fraunhofer ISI finds that reaching climate neutrality by 2050 will rest on seven well-known building blocks: renewables, energy efficiency, electric transport, electric and shared (district) heating, storage, grids, and clean fuels for uses that cannot run on electricity. New technologies such as small nuclear reactors, fusion or carbon removal play only a small role, and too much focus on them could slow progress. The main obstacles are grid capacity, slow permits, skilled workers, supply chains, finance and public support.",
+    "title": "EU report: proven technologies, not breakthroughs, will deliver climate neutrality",
+    "why": "The report backs what many cities already do – efficiency, heat pumps, district heating and local renewables – and points to permits, skills and public support, where local governments have real influence."
+   },
+   {
+    "date": "7 Dec",
+    "full": null,
+    "heat": true,
+    "id": "perth-heatwave-power-cuts",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968"
+    },
+    "summary": "Perth in Western Australia reached 41.2°C on 7 December, about 12 degrees above the monthly average, and the night did not cool below 21°C. Almost 2,000 homes and businesses lost power at the peak, partly linked to a bushfire, and dozens of small fires started in the suburbs. Extreme and severe heatwave warnings cover most of the state, with the heat expected to ease later in the week.",
+    "title": "Early-summer heatwave in Perth cuts power to almost 2,000 homes and businesses",
+    "why": "It shows how heat, fires and power cuts can hit at the same time, a risk that city heat plans and local grid operators in Europe also need to prepare for."
+   },
+   {
+    "date": "6 Dec",
+    "full": null,
+    "heat": true,
+    "id": "shanghai-december-heat-record",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "The Nation (news wire)",
+     "url": "https://www.nation.com.pk/07-Dec-2026/shanghai-heat-shatters-december-record-snowstorm-hits-beijing"
+    },
+    "summary": "Central Shanghai reached 26.6°C on Sunday 6 December, a December record for the second day running, according to the city's weather bureau. The day before, it logged 25.2°C, already above the old record of 24.1°C from 1921. At the same time, a snowstorm hit Beijing.",
+    "title": "Shanghai breaks its December heat record two days in a row",
+    "why": "Record winter warmth adds to signs that the current strong El Niño and global warming are pushing temperatures into new ranges, which matters for long-term heat planning in cities."
+   },
+   {
+    "date": "7 Dec",
+    "full": null,
+    "id": "el-nino-europe-winter",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/07/a-collapsed-polar-vortex-and-45c-heat-how-el-nino-hits-europe-differently-from-rest-of-the"
+    },
+    "summary": "Forecasters say the record El Niño, a natural warming of the Pacific Ocean, may weaken the polar vortex, the band of winds that usually keeps Arctic air in the north. The UK Met Office reported the earliest major reversal of these winds on record last month, and some parts of the Balkans and Türkiye could see temperatures 10–15°C below normal. Scientists stress that effects on Europe are much harder to predict than in places like Australia, where it tends to bring heat and drought.",
+    "title": "Why the strong El Niño could bring Europe a colder winter while others bake",
+    "why": "A colder winter means more heating demand and higher energy bills, so cities may need to step up support for households at risk of energy poverty."
+   },
+   {
+    "date": "2 Dec",
+    "full": {
+     "label": "Opinion CDR-1300-2026",
+     "url": "https://www.cor.europa.eu/en/our-work/opinions/cdr-1300-2026"
+    },
+    "id": "cor-citizens-energy-package-opinion",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "European Committee of the Regions",
+     "url": "https://cor.europa.eu/en/news/citizens-energy-package-strengthening-consumer-rights-and-supporting-energy-communities"
+    },
+    "summary": "The European Committee of the Regions, which speaks for local and regional governments in the EU, adopted its opinion on the Commission's Citizens Energy Package. It calls for a permanent ban on cutting off energy, social tariffs, renovation of the worst buildings first, free smart meters for all households, and national targets for energy communities to help reach 90 gigawatts by 2030. It also asks for more technical and financial help for small municipalities and one-stop shops for advice.",
+    "title": "EU regions call for a ban on energy cut-offs and more support for energy communities",
+    "why": "The opinion sets out the local government view on energy poverty and energy communities as EU lawmakers work on the package, and gives cities arguments for their own advocacy."
+   },
+   {
+    "date": "7 Dec",
+    "full": null,
+    "id": "azores-flash-floods",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/07/dozens-displaced-and-18-injured-after-flash-floods-hit-portugals-azores-islands"
+    },
+    "summary": "Heavy rain caused flash floods and landslides on São Miguel, the largest island of the Azores, on Saturday 5 December. 18 people had minor injuries, 90 were forced from their homes in Lagoa, and damage to roads and walls is above €2 million. More heavy rain was forecast for Tuesday.",
+    "title": "Flash floods in Portugal's Azores displace 90 people",
+    "why": "Small municipalities like Lagoa and Ribeira Grande carry much of the clean-up cost, showing why local flood planning and access to EU adaptation funds matter."
+   }
+  ]
+ },
+ {
   "coverage": "Fri 4 – Mon 7 Dec",
   "date": "2026-12-07",
   "generatedAt": "2026-12-07T07:15:00+01:00",
