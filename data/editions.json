@@ -1,5 +1,95 @@
 [
  {
+  "coverage": "Tue 8 – Wed 9 Dec",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:25:00+01:00",
+  "weekend": false,
+  "note": "No new heat news in the coverage window; El Niño and recent heat records were covered in earlier editions.",
+  "overview": "A quiet news day before a busy end of week, when EU energy and environment ministers meet to agree positions on grid charges and the carbon market. New items include an EU report on pollution trends with data for capital cities, a new far-right state government in Germany, the UN Water Conference and a city exchange call closing in January.",
+  "items": [
+   {
+    "date": "7 Dec",
+    "full": {
+     "label": "Zero Pollution Monitoring and Outlook 2026 (EEA)",
+     "url": "https://www.eea.europa.eu/en/analysis/publications/zero-pollution-monitoring-and-outlook-2026"
+    },
+    "id": "zero-pollution-outlook-2026",
+    "importance": "high",
+    "section": "science",
+    "top": true,
+    "source": {
+     "name": "European Environment Agency",
+     "url": "https://www.eea.europa.eu/en/newsroom/news/progressing-towards-2030-zero-pollution-targets"
+    },
+    "summary": "The European Commission and the European Environment Agency (EEA) published the third Zero Pollution Monitoring and Outlook report together with the fifth Clean Air Outlook. Early deaths linked to fine particle air pollution (PM2.5) have fallen by 57% since 2005, already beyond the 2030 target. But harmful noise, microplastic releases, nutrient pollution and waste are still too high, and several 2030 targets are off track.",
+    "title": "EU pollution report: deaths from fine dust more than halved, but noise and microplastics lag behind",
+    "why": "A companion online dashboard compares regions and all EU capital cities on air, water and soil quality, which local governments can use to check their own progress and make the case for action on noise and air."
+   },
+   {
+    "date": "10 Dec",
+    "full": null,
+    "id": "council-week-grid-charges-ets",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "EUbusiness – EU Agenda: Week Ahead 7–12 December 2026",
+     "url": "https://www.eubusiness.com/politics/eucalendar/"
+    },
+    "summary": "On Thursday, EU energy ministers aim to agree their joint position on a new law on electricity network charges, meant to help lower power bills, and will debate energy security. EU environment ministers meet on 10 or 11 December and aim to agree their position on reforming the EU Emissions Trading System (the carbon market). After that, talks with the European Parliament can start.",
+    "title": "This week: EU ministers aim to agree positions on electricity grid charges and the carbon market",
+    "why": "Grid charges make up a large share of household and municipal power bills, and the carbon market shapes energy and heating costs, so both positions matter for local energy planning and energy poverty."
+   },
+   {
+    "date": "8 Dec",
+    "full": {
+     "label": "Clean Energy Wire Q&A: what the state election result means for Germany's energy transition",
+     "url": "https://www.cleanenergywire.org/factsheets/qa-what-does-far-right-state-election-win-mean-germanys-energy-transition"
+    },
+    "id": "saxony-anhalt-afd-premier",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Landtag Sachsen-Anhalt",
+     "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+    },
+    "summary": "The state parliament of Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany (AfD) as premier in a second round, with 44 votes, more than his party's own seats. The AfD rejects current energy transition policies, and its election programme promised obstacles to wind and solar expansion in the state. Most rules on renewables, coal exit and emissions are set at federal level, so the state's room is mainly in how these are carried out.",
+    "title": "Germany: first far-right state premier elected in Saxony-Anhalt",
+    "why": "Municipalities in the state depend on state-level planning and implementation for wind sites and local energy projects, so delays or legal disputes could affect local projects."
+   },
+   {
+    "date": "8–10 Dec",
+    "full": null,
+    "id": "un-water-conference-2026",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+    },
+    "summary": "The 2026 UN Water Conference, co-hosted by the United Arab Emirates and Senegal, runs from 8 to 10 December. It aims to speed up progress towards clean water and sanitation for all by 2030; about 2.1 billion people still lacked safely managed drinking water in 2024. There will be no negotiated declaration, only a summary by the two co-hosting presidents; a dialogue on 10 December covers climate, disasters and drought.",
+    "title": "UN Water Conference meets in Abu Dhabi",
+    "why": "Water security is becoming central to climate adaptation, and the EU environment Commissioner hosted a side event there on Europe's Water Resilience Strategy, which cities and water utilities will help put into practice."
+   },
+   {
+    "date": "closes 15 Jan",
+    "full": {
+     "label": "City2City programme page",
+     "url": "https://urbantransitionsmission.org/utm-city2city/"
+    },
+    "id": "utm-city2city-call-3",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "European Commission – Research and Innovation",
+     "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/urban-transitions-mission-opens-its-third-city2city-call-cities-worldwide-2026-11-30_en"
+    },
+    "summary": "The Urban Transitions Mission, linked to the EU Mission for Climate-Neutral and Smart Cities, has opened its third City2City call. It helps cities build skills for net-zero and climate-resilient change and find pilot actions to scale up. Cities with at least 50,000 people that have signed the Global Covenant of Mayors and have a city-wide climate plan can apply until 15 January 2027.",
+    "title": "Urban Transitions Mission opens third City2City call for city exchanges",
+    "why": "A low-barrier way for larger European cities with a climate plan to join international peer learning with cities worldwide."
+   }
+  ]
+ },
+ {
   "coverage": "Mon 7 – Tue 8 Dec",
   "date": "2026-12-08",
   "generatedAt": "2026-12-08T07:20:00+01:00",
