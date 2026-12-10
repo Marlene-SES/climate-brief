@@ -1,5 +1,113 @@
 [
  {
+  "coverage": "Wed 9 – Thu 10 Dec",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:30:00+01:00",
+  "weekend": false,
+  "note": "A quiet day for new EU laws and funding calls; many institutions are busy with the Energy Council and end-of-year negotiations.",
+  "overview": "EU energy ministers meet in Brussels today to agree their position on new rules for electricity grid charges, which make up about a quarter of household bills. Also in this edition: the 2029 European Green Capital and Green Leaf awards open for cities, a new German count of people in energy poverty, and extreme heat in South Africa's Western Cape.",
+  "items": [
+   {
+    "date": "10 Dec",
+    "full": {
+     "label": "Media advisory with agenda",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/media-advisory-transport-telecommunications-and-energy-council-energy-of-10-december-2026/"
+    },
+    "id": "energy-council-network-charges",
+    "importance": "high",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "Council of the EU – Energy Council, 10 December 2026",
+     "url": "https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/"
+    },
+    "summary": "Energy ministers meet in Brussels on 10 December to agree the Council's position on a new law on network charges, the fees for using power grids. The Commission proposed the law in July 2026 to make grid fees clearer and cheaper and to make better use of existing grids; these fees are roughly a quarter of household electricity bills. Ministers will also hold a first debate on the new energy security package presented on 2 December, then talks with the European Parliament can follow.",
+    "title": "EU energy ministers aim to agree their position on electricity grid charges today",
+    "why": "Grid fees shape what households, public buildings and city-owned utilities pay for electricity, and how cheaply heat pumps, e-buses and charging points can be run."
+   },
+   {
+    "date": "opened 7 Dec",
+    "full": {
+     "label": "How to apply and key dates",
+     "url": "https://environment.ec.europa.eu/topics/urban-environment/european-green-capital-award/applying-awards_en"
+    },
+    "id": "green-capital-leaf-2029",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "European Commission – DG Environment",
+     "url": "https://environment.ec.europa.eu/news/call-opens-2029-european-cities-awards-2026-12-07_en"
+    },
+    "summary": "The European Commission has opened the competition for the 2029 European Green Capital (cities over 100,000 people, €600,000 prize) and European Green Leaf (towns over 20,000 people, up to two winners with €200,000 each). Applications close on 5 April 2027; the judging now follows the Green City Accord and includes both climate protection and climate adaptation. A free online workshop for applicants takes place on 18 February 2027, and the winners will be named in autumn 2027 in Heilbronn, Germany.",
+    "title": "Cities can now apply for the 2029 European Green Capital and Green Leaf awards",
+    "why": "A well-known award that brings money, visibility and expert feedback for every eligible applicant – useful for cities that want to show their climate and adaptation work."
+   },
+   {
+    "date": "9 Dec",
+    "full": {
+     "label": "National plans and Commission opinions",
+     "url": "https://energy.ec.europa.eu/topics/energy-security/security-electricity-supply/risk-preparedness-plans-electricity-sector-national-competent-authorities-and-commissions-opinions_en"
+    },
+    "id": "electricity-risk-preparedness-opinions",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "European Commission – DG Energy",
+     "url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en"
+    },
+    "summary": "The European Commission has published its opinions on the plans each EU country has made to prevent and handle electricity supply crises, such as blackouts or severe shortages. It checked how countries spot risks, whether their measures are strong enough and how they work with neighbouring countries. Countries now have three months to update their plans or explain why they disagree.",
+    "title": "Commission gives its verdict on national plans for electricity crises",
+    "why": "These national plans set out who gets power first in a crisis and how; cities run hospitals, water, transport and other essential services that depend on them."
+   },
+   {
+    "date": "8 Dec",
+    "full": {
+     "label": "Ariadne analysis: energy cost burden (German, PDF)",
+     "url": "https://www.oeko.de/fileadmin/oekodoc/Ariadne-Analyse_Energiekostenbelastung.pdf"
+    },
+    "id": "germany-energy-poverty-13m",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/135-million-people-germany-face-energy-poverty-report"
+    },
+    "summary": "A study by the research institutes Öko-Institut, RWI and IW Köln compared five data sets and found that 12–16% of people in Germany are under heavy strain from power and heating costs. Tenants are hit harder than owners, and about 21% of people in the least efficient buildings are affected, compared with about 4% in the most efficient ones. Germany still has no official definition of energy poverty or regular monitoring of it.",
+    "title": "Germany: up to 13.5 million people struggle to pay energy bills, study finds",
+    "why": "The link between poor buildings and energy poverty points to targeted renovation of rented and social housing – an area where cities and municipal housing companies can act."
+   },
+   {
+    "date": "9–10 Dec",
+    "full": null,
+    "heat": true,
+    "id": "western-cape-extreme-heat",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "Cape Argus",
+     "url": "https://capeargus.co.za/news/2026-12-09-extreme-heat-warning-as-western-cape-temperatures-head-for-46c/"
+    },
+    "summary": "South Africa's weather service issued heatwave warnings for 9 and 10 December, with up to 46°C forecast inland and 37°C in central Cape Town. Some stations could break December records for both daytime highs and night-time lows. Authorities advised people to drink water, avoid the midday sun and check on older people and babies; temperatures should drop from 11 December.",
+    "title": "South Africa: extreme heat warning as Western Cape heads for 46°C",
+    "why": "A reminder of how fast heat warnings must reach residents – including hot nights, which are dangerous for health and common in cities."
+   },
+   {
+    "date": "9 Dec",
+    "full": null,
+    "id": "amoc-europe-cooling-unlikely",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "Gizmodo (on a study in Nature)",
+     "url": "https://gizmodo.com/heres-how-a-weakening-atlantic-current-will-actually-affect-europes-temperatures-2000850006"
+    },
+    "summary": "Researchers from the University of Hamburg and ETH Zürich analysed 72 climate simulations and found that Europe keeps warming to 2100 even if the big Atlantic ocean current system (known as AMOC) weakens. Each 10% of weakening cools European land by about 0.23°C on average, which is not enough to cancel global warming in most places. Ireland, Britain and Atlantic coasts are most sensitive, while central and eastern Europe would need extreme weakening to cool.",
+    "title": "Study: a weaker Atlantic ocean current is unlikely to cool most of Europe this century",
+    "why": "Cities should keep planning for more heat, not a colder future, even as debate about the ocean current continues."
+   }
+  ]
+ },
+ {
   "coverage": "Tue 8 – Wed 9 Dec",
   "date": "2026-12-09",
   "generatedAt": "2026-12-09T07:25:00+01:00",
