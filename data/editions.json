@@ -1,5 +1,113 @@
 [
  {
+  "coverage": "Thu 10 – Fri 11 Dec",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:58:00+01:00",
+  "weekend": false,
+  "note": "Environment ministers meet today (11 Dec) on the carbon market; the outcome of Thursday's energy security debate was not yet reported.",
+  "overview": "EU energy ministers agreed their position on how electricity grid costs are charged to customers, while the European Parliament put off its vote on reforming the EU carbon market until early 2027. A new Eurocities survey shows how much last summer's heat cost European cities, and Copernicus confirmed that November was the first month more than 2°C warmer than pre-industrial times.",
+  "items": [
+   {
+    "date": "10 Dec",
+    "full": {
+     "label": "Council position (general approach) on the network charges regulation",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16449-2026-INIT/en/pdf"
+    },
+    "id": "council-network-charges",
+    "importance": "high",
+    "section": "policy",
+    "top": true,
+    "source": {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+    },
+    "summary": "EU energy ministers agreed the Council's position on new rules for network charges, the fees that pay for building and running power grids and make up roughly a quarter of household bills. They want clearer, comparable tariffs, smart meters for 50% of customers by 2030 and 75% by 2033, and the option to connect the most ready projects first instead of first come, first served. Ministers dropped the Commission's plan to tax electricity less than gas and instead asked countries to encourage electrification; talks with Parliament start once it has its own position, expected in March.",
+    "title": "EU energy ministers agree their position on electricity grid charges",
+    "why": "Grid fees shape energy bills and the cost of heat pumps and electric transport in cities, and the new connection rules matter for municipal utilities, local renewables and large users such as data centres."
+   },
+   {
+    "date": "9–11 Dec",
+    "full": {
+     "label": "Environment Council, 11 December 2026 (agenda)",
+     "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+    },
+    "id": "ets-vote-delayed",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "EU Perspectives",
+     "url": "https://euperspectives.eu/2026/12/carbon-market-vote-slips-as-epp-eyes-deal-without-greens/"
+    },
+    "summary": "The European Parliament took its vote on reforming the EU Emissions Trading System (the carbon market) off the 16 December agenda, after around 60 centre-right MEPs said they could not support the deal its environment committee passed on 7 December. The vote is now expected in January or February 2027. Environment ministers meet today (11 December) to try to agree the Council's own position, which aims to bring the carbon market in line with the EU's 2040 target of a 90% emissions cut.",
+    "title": "Carbon market reform: Parliament delays its vote, EU ministers try to agree today",
+    "why": "The delay means slower certainty on carbon prices, which affect local heating and energy costs and the money national governments raise for climate and social programmes."
+   },
+   {
+    "date": "9 Dec",
+    "full": {
+     "label": "Eurocities Pulse Survey on Extreme Heat 2026 (PDF)",
+     "url": "https://eurocities.eu/wp-content/uploads/2026/12/Eurocities-Pulse-Survey-on-Extreme-Heat-2026.pdf"
+    },
+    "heat": true,
+    "id": "eurocities-heat-survey",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "Eurocities",
+     "url": "https://eurocities.eu/latest/eurocities-survey-europes-cities-are-paying-the-price-of-climate-inaction/"
+    },
+    "summary": "A survey of 40 cities in 16 European countries found that 70% paid for emergency heatwave measures from their own budgets or had no dedicated funding. Over half saw moderate or severe strain on health and emergency services; 90% issued public health warnings and 58% opened cooling shelters. The network of large cities wants a central role for cities in national climate resilience plans and dedicated EU money behind the planned Climate Resilience Framework.",
+    "title": "Eurocities survey: last summer's heat strained city budgets and health services",
+    "why": "It gives cities fresh evidence to argue for heat adaptation funding and a say in national resilience plans."
+   },
+   {
+    "date": "10 Dec",
+    "full": {
+     "label": "Copernicus climate bulletins",
+     "url": "https://climate.copernicus.eu/climate-bulletin"
+    },
+    "id": "copernicus-november-2c",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "European Commission (Copernicus)",
+     "url": "https://defence-industry-space.ec.europa.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels-2026-12-10_en"
+    },
+    "summary": "The EU's Copernicus climate service confirmed that November 2026 was 2.05°C warmer than the pre-industrial average, the first month on record above 2°C, with a record 12-day run above that level. Sea surface temperatures also set a November record, and 2026 is now the second warmest year and may match 2024. Separately, the UK Met Office forecast that 2027 will very likely be the hottest year on record, at about 1.7°C above pre-industrial levels, boosted by the strong El Niño.",
+    "title": "Copernicus confirms November was the first month above 2°C; 2027 likely to be even hotter",
+    "why": "Cities should plan for another hot year in 2027, with more pressure on heat-health plans, water and energy for cooling."
+   },
+   {
+    "date": "10 Dec",
+    "full": null,
+    "id": "germany-eeg-2027-grid-package",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "energiezukunft",
+     "url": "https://www.energiezukunft.eu/politik/bundestag-beschliesst-eeg-2027-und-netzpaket"
+    },
+    "summary": "The German Bundestag passed the renewable energy law for 2027 (EEG) and a grid package. A planned rule letting grid operators refuse payment for curtailed power was dropped; instead new wind and solar plants get capped connection capacity, and output is limited at peak times in congested grid areas. Small rooftop solar keeps a fixed payment until 2030, 7% of wind tender volume is set aside for community wind farms, and the package also amends the heat planning law; the Bundesrat (upper house) still has to approve it next week.",
+    "title": "Germany: parliament passes new renewables law and grid connection package",
+    "why": "Municipalities are affected by the rules on community wind, a cap on land lease payments they criticised, and changes to local heat planning."
+   },
+   {
+    "date": "7–10 Dec",
+    "full": null,
+    "id": "fog-price-spike",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/dunkelflaute-or-a-fog-casting-fail-why-electricity-prices-hit-record-highs-in-europe-this-"
+    },
+    "summary": "On 7 December, short-term electricity prices in Germany, France, Belgium and the Netherlands hit the market cap of €15,000 per megawatt-hour for about 25 minutes. Thick fog cut solar output well below forecasts while cold weather raised demand, and analysts point mainly to forecasting errors. Experts say more battery storage could have covered the gap.",
+    "title": "Fog and forecasting errors briefly push power prices to the EU maximum",
+    "why": "Price spikes like this reach municipal utilities and dynamic tariffs, and show why local storage and flexibility matter."
+   }
+  ]
+ },
+ {
   "coverage": "Wed 9 – Thu 10 Dec",
   "date": "2026-12-10",
   "generatedAt": "2026-12-10T07:30:00+01:00",
