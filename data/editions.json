@@ -1,5 +1,136 @@
 [
  {
+  "coverage": "Fri 11 – Mon 14 Dec",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T06:47:16+01:00",
+  "items": [
+   {
+    "date": "12 Dec",
+    "full": null,
+    "id": "ets-reform-talks-fail",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Council of the EU – Environment Council, 11 December 2026",
+     "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+    },
+    "summary": "After talks that ran into the early hours of Saturday, EU environment ministers could not agree a common position on reforming the EU Emissions Trading System (ETS), the carbon market that makes power plants, factories, airlines and shipping pay for their CO2. Italy led a group of countries large enough to block the compromise, saying it did not protect business enough. The reform would extend the carbon market into the 2030s and match it to the EU goal of cutting net emissions by 90% by 2040; work will continue next year.",
+    "title": "EU ministers fail to agree on carbon market reform; talks move to 2027",
+    "top": true,
+    "why": "The delay prolongs uncertainty about future carbon prices, which shape energy costs, local investment cases and the revenue that flows into EU climate funds used by cities and regions."
+   },
+   {
+    "date": "7 Dec",
+    "full": null,
+    "heat": true,
+    "id": "stuttgart-heat-plan",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "City of Stuttgart",
+     "url": "https://www.stuttgart.de/service/aktuelle-meldungen/2026/dezember/mehr-schutz-vor-hitze-stuttgart-nimmt-besonders-gefaehrdete-menschen-in-den-blick"
+    },
+    "summary": "After ten days in a row at 35°C or more and 13 tropical nights in June 2026, which pushed ambulance services and hospitals to their limits, Stuttgart's administration gave the city council a heat action plan. It covers five areas: cool places and protecting critical services, more shade, greenery and water in the city, public health protection, safety of city staff, and heat protection in city buildings such as care homes, day-care centres and schools. Funded short-term measures start in 2027; medium-term ones go into the 2028/2029 budget talks.",
+    "title": "Stuttgart presents a heat protection plan focused on the most vulnerable",
+    "why": "A practical example of a German city turning a heat summer into a budget-linked, step-by-step plan that targets older people, small children and people in poorly cooled homes."
+   },
+   {
+    "date": "10 Dec",
+    "full": null,
+    "id": "germany-nki-2027-cuts",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "Federal Environment Ministry",
+     "url": "https://www.bundesumweltministerium.de/ME12017"
+    },
+    "summary": "After budget cuts, Germany's National Climate Protection Initiative (NKI) has about €389 million for municipal climate projects in 2027. From 16 January 2027 the e-cargo bike funding ends early, and the municipal funding guideline (Kommunalrichtlinie) stops taking new applications for renovating outdoor and street lighting (sports facility lighting is exempt). Applications under the Kommunalrichtlinie submitted from 2027 can probably only be approved in early 2028; money already approved will still be paid.",
+    "title": "Germany: less federal climate funding for municipalities in 2027",
+    "why": "German municipalities planning climate projects for 2027 should expect longer waits and fewer funding options, and may want to submit lighting applications before mid-January."
+   },
+   {
+    "date": "11 Dec",
+    "full": null,
+    "id": "eu-power-emissions-rise",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/11/germanys-gas-headache"
+    },
+    "summary": "Emissions from EU electricity generation rose about 7% in the first 11 months of 2026, to 546 million tonnes, according to Reuters analysis of Ember and LSEG data. Germany's gas-fired power reached a record 30% share of generation in November, as wind output since early November was the lowest since at least 2023. German spot power prices hit about €318 per megawatt-hour at the start of December, far above the year's average.",
+    "title": "EU power-sector emissions rise for the first time in three years as German gas use hits records",
+    "why": "Weak wind and high gas use push up both emissions and prices, strengthening the case for local flexibility, storage and demand reduction that municipalities and their utilities can drive."
+   },
+   {
+    "date": "10 Dec",
+    "full": {
+     "label": "Grid development plan electricity (Netzentwicklungsplan Strom)",
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NEP/Strom/start.html"
+    },
+    "id": "germany-grid-plan-confirmed",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Bundesnetzagentur",
+     "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html"
+    },
+    "summary": "The Federal Network Agency (Bundesnetzagentur) approved the electricity grid development plan for 2025–2037/2045. It confirms about 2,850 km of new high-voltage lines and the reinforcement of 2,250 km of existing ones, two new links to Switzerland and Great Britain, and eight more North Sea connections for up to 53.8 gigawatts of offshore wind by 2038. Of the newly proposed long-distance direct-current lines, only two were confirmed, and 41 of 159 proposed alternating-current measures were rejected.",
+    "title": "Germany's grid regulator confirms the national power grid expansion plan",
+    "why": "The plan sets which transmission projects will cross regions in the coming years, affecting local planning, permits and public engagement in the municipalities along the routes."
+   },
+   {
+    "date": "11 Dec",
+    "full": null,
+    "id": "germany-special-fund-additionality",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/germanys-special-fund-fails-spur-additional-climate-action-measures-report"
+    },
+    "summary": "An analysis by the economic institute ZEW Mannheim and WWF Germany finds that about 70% of the €140.2 billion paid out of Germany's special fund for infrastructure and climate neutrality this year made up for cuts to the core budget, rather than adding new investment. The €500 billion fund was agreed in 2025 on the condition that its money would be additional. An ifo institute study in November came to similar conclusions.",
+    "title": "Report: most of Germany's climate and infrastructure fund replaces regular spending",
+    "why": "If the fund mostly replaces existing budgets, municipalities cannot count on it for extra money for heating networks, renovation or adaptation."
+   },
+   {
+    "date": "13–14 Dec",
+    "full": null,
+    "heat": true,
+    "id": "brazil-red-heat-alert",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "O Tempo",
+     "url": "https://www.otempo.com.br/tempo/2026/12/13/onda-de-calor-castiga-5-estados-e-147-cidades-ate-segunda-14-veja-se-a-sua-esta-em-alerta-vermelho"
+    },
+    "summary": "Brazil's national weather institute (INMET) issued its highest-level heatwave alert, meaning 'great danger', for 147 municipalities in Bahia, Minas Gerais, Goiás, Piauí and Tocantins on Sunday and Monday. Temperatures are about 5°C above average for more than five days, with highs of up to 41°C forecast in Piauí. Residents are asked to contact civil protection if needed.",
+    "title": "Brazil: red heatwave alert for 147 cities in five states",
+    "why": "Another early-summer heat emergency during the record El Niño, showing how long, intense heat periods are testing city warning systems and health services worldwide."
+   },
+   {
+    "date": "14–17 Dec",
+    "full": {
+     "label": "European Parliament draft plenary agenda, December session",
+     "url": "https://www.europarl.europa.eu/sedcms/documents/PRIORITY_INFO/1863/SYN_PDOJ_December_STR_EN.pdf"
+    },
+    "id": "week-ahead-strasbourg",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Toute l'Europe – European agenda 14–20 December",
+     "url": "https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-14-au-20-decembre-2026/"
+    },
+    "summary": "At its plenary session in Strasbourg, the European Parliament is due to vote on Tuesday 15 December on easing CO2 standards for new cars and vans, on revised free-allowance rules for industry under the carbon market, and on several 'omnibus' packages that simplify waste and industrial emissions laws. The European Commission is expected to present its long-delayed Circular Economy Act the same day. A debate on phasing out Russian oil imports is scheduled for Wednesday.",
+    "title": "This week: Parliament votes on car CO2 rules; Circular Economy Act expected",
+    "why": "Car rules shape the pace of electric mobility in cities, and the Circular Economy Act could change how municipal waste and recycling schemes are organised and funded."
+   }
+  ],
+  "note": "A quiet weekend for new science and EU calls; this week's Strasbourg session brings votes on car CO2 rules and an expected Circular Economy Act.",
+  "overview": "EU environment ministers failed to agree on reforming the EU carbon market after all-night talks, so the decision moves to 2027. In Germany, federal climate funding for municipalities shrinks next year, while new data show gas use and power-sector emissions rising.",
+  "weekend": true
+ },
+ {
   "coverage": "Thu 10 – Fri 11 Dec",
   "date": "2026-12-11",
   "generatedAt": "2026-12-11T06:58:00+01:00",
