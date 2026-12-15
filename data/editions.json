@@ -1,5 +1,135 @@
 [
  {
+  "coverage": "Mon 14 – Tue 15 Dec",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:48:00+01:00",
+  "items": [
+   {
+    "date": "14 Dec",
+    "full": null,
+    "id": "industrial-accelerator-act-committee-vote",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "European Parliament press room",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/made-in-eu-meps-propose-changes-to-landmark-eu-industry-protection-law"
+    },
+    "summary": "Three European Parliament committees voted 106 to 54, with 15 abstentions, for their position on the Industrial Accelerator Act, a planned EU law to support cleaner industry. From 2029, public tenders and support schemes for steel, cement and aluminium would need at least 25% EU-made and low-carbon content, rising to 40% for steel and cement by 2036. The decision to start talks is announced to the full Parliament today and can still be challenged there; national governments have not yet agreed their own position.",
+    "title": "Parliament committees back rules for low-carbon, EU-made materials in public tenders",
+    "top": true,
+    "why": "Cities buy large amounts of steel and cement for buildings, roads and bridges. If the rules pass, local tenders would have to change, which could affect prices and paperwork but also create demand for cleaner materials."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "European Parliament agenda, 14–20 December (PDF)",
+     "url": "https://www.europarl.europa.eu/pdfs/news/expert/agenda_week_by_type/51-2026/51-2026_en.pdf"
+    },
+    "id": "car-co2-plenary-vote-today",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/"
+    },
+    "summary": "The full Parliament is due to vote around midday on its position on CO2 limits for new cars and vans. Its environment committee wants a 87.5% cut for cars by 2035, instead of the 100% in today's law and the 90% proposed by the European Commission, and 80% for vans. National governments postponed their own decision and may try again on 16 December; after that, both sides still have to agree on one text.",
+    "title": "European Parliament votes today on weaker CO2 rules for new cars",
+    "why": "The result will influence how quickly electric cars and vans replace petrol and diesel ones, and so how cities plan charging points, clean air measures and transport emission targets."
+   },
+   {
+    "date": "15 Dec",
+    "full": null,
+    "id": "circular-economy-act-draft",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Don't Waste It",
+     "url": "https://dontwasteit.hu/en/circular-economy-act-draft-leak/"
+    },
+    "summary": "The European Commission is expected to present its Circular Economy Act today, after several delays. A leaked draft from 3 December would set common EU rules for making producers pay for the waste from their products, in seven groups including packaging, textiles and electronics. It would also require a check of reusable materials before demolishing buildings of 1,000 square metres or more; the official text may differ.",
+    "title": "Circular Economy Act expected today: what a leaked draft contains",
+    "why": "The draft would also ask public buyers to give weight to used furniture and refurbished computers in tenders. That would directly change how city administrations shop and how they plan demolition work."
+   },
+   {
+    "date": "14 Dec",
+    "full": null,
+    "id": "hamburg-first-deep-geothermal",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Project website IW3 Hamburg (German)",
+     "url": "https://www.iw3-hamburg.de/2026/12/14/hamburgs-erste-tiefengeothermie-anlage-liefert-waerme/"
+    },
+    "summary": "The city-owned company Hamburger Energiewerke has started feeding heat from more than 1,300 metres underground into the local heating network in Wilhelmsburg; the first heat flowed on 10 December. The water is about 48°C, so large heat pumps raise it to the 75–85°C the network needs. At full operation, the plant should cover about two-thirds of the heat in the future Wilhelmsburg network, enough on paper for over 6,000 households, and two existing networks are due to be joined in spring 2027.",
+    "title": "Hamburg's first deep geothermal plant starts delivering heat",
+    "why": "It shows that even fairly low underground temperatures can heat city districts when combined with heat pumps. This is useful for other municipalities working on their local heat plans."
+   },
+   {
+    "date": "14 Dec",
+    "full": null,
+    "id": "bundesrat-eeg-grid-package-18-dec",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "photon.info (German)",
+     "url": "https://www.photon.info/news/eeg-novelle-und-netzpaket-am-18-dezember-im-bundesrat-begleitende-entschliessung-geplant/"
+    },
+    "summary": "The Bundesrat, where Germany's states are represented, makes its final decision on 18 December on the 2027 renewable energy law (EEG) and the grid connection package. Its lead committee recommends letting both pass without calling a mediation committee. A planned accompanying statement criticises red tape for energy sharing and direct power supply; the laws should start on 1 January 2027, but the EU still has to approve the state aid.",
+    "title": "Germany: upper house set to decide on renewables and grid laws on Friday",
+    "why": "Municipal utilities, community energy groups and local solar owners would get clarity on the rules from January. The criticism on energy sharing also shows where local projects still face hurdles."
+   },
+   {
+    "date": "closes 21 Dec",
+    "full": {
+     "label": "Guidelines for applicants",
+     "url": "https://www.eucityfacility.eu/documents/guidelines-applicants"
+    },
+    "id": "eucf-call-8-closing",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "European City Facility",
+     "url": "https://www.eucityfacility.eu/calls/call-8"
+    },
+    "summary": "The European City Facility's eighth call closes on 21 December at 17:00 Brussels time. It gives 62 fixed grants of €60,000 to municipalities, local authorities and their groupings to turn energy or heating and cooling plans into projects ready for investment. Applicants need a climate or energy plan and a letter of support signed by the mayor or another political representative.",
+    "title": "Last week to apply: €60,000 for local energy investment plans",
+    "why": "A small, fixed grant that also suits smaller municipalities. It is open to all EU countries plus Iceland, Ukraine, Moldova, Montenegro and North Macedonia."
+   },
+   {
+    "date": "14 Dec",
+    "full": null,
+    "heat": true,
+    "id": "east-australia-heatwave",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261214/3ae645d4ab4d4815b1787ec5a7c24584/c.html"
+    },
+    "summary": "Australia's weather bureau said on Monday that all of New South Wales and large parts of Queensland and Victoria would have heatwave conditions, severe in Brisbane and western Sydney. Penrith, on the edge of Sydney, was forecast to reach 40°C on Monday and 39°C on Tuesday. Severe heat should last until Tuesday in western Sydney and Wednesday in Brisbane.",
+    "title": "Severe heatwave covers much of eastern Australia",
+    "why": "The forecast shows how heat can differ within one city region, with severe conditions in the western suburbs. City heat plans need local warnings and cool places where the risk is highest."
+   },
+   {
+    "date": "11 Dec",
+    "full": null,
+    "id": "antarctic-ice-shelves-tipping-points",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "British Antarctic Survey",
+     "url": "https://bas-newsroom.prgloo.com/news/new-study-identifies-critical-climate-tipping-points-for-antarcticas-two-largest-ice-shelves"
+    },
+    "summary": "Research led by the British Antarctic Survey suggests the Ross ice shelf could pass a point of no easy return at about 4.1°C of global warming, and the Filchner-Ronne shelf at about 5.5°C. The numbers are uncertain, and the process for Ross could begin at about 2.8°C. These floating shelves slow the flow of land ice into the sea; losing them could add tens of centimetres to sea level over later centuries, but fast emission cuts could prevent it.",
+    "title": "Study finds tipping points for Antarctica's two largest ice shelves",
+    "why": "Coastal cities plan sea walls, ports and housing for many decades. The study shows that today's emissions also shape sea levels far beyond those plans."
+   }
+  ],
+  "note": "This edition was written early on 15 December, before today's votes in Strasbourg and the expected Circular Economy Act; no new EU calls or consultations were found.",
+  "overview": "European Parliament committees backed rules that would make public buyers choose more low-carbon, EU-made steel, cement and aluminium, and the full Parliament votes on weaker CO2 rules for cars today. In Hamburg, the city's first deep geothermal plant has started to deliver heat.",
+  "weekend": false
+ },
+ {
   "coverage": "Fri 11 – Mon 14 Dec",
   "date": "2026-12-14",
   "generatedAt": "2026-12-14T06:47:16+01:00",
