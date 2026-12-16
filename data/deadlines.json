@@ -16,22 +16,6 @@
   "note": "Single stage, 17:00 CET"
  },
  {
-  "id": "biogenic-carbon-buildings-consultation",
-  "date": "2026-12-10",
-  "kind": "Consultation",
-  "title": "Certification of biogenic carbon storage in buildings",
-  "url": "https://climate.ec.europa.eu/index_en",
-  "note": "Public consultation, DG Climate Action"
- },
- {
-  "id": "eucf-call-8",
-  "date": "2026-12-21",
-  "kind": "Call",
-  "title": "European City Facility call 8 (€60,000 per municipality)",
-  "url": "https://www.eucityfacility.eu/calls/call-8",
-  "note": "17:00 Brussels time"
- },
- {
   "id": "netzerocities-ect2",
   "date": "2026-12-03",
   "kind": "Call",
@@ -40,12 +24,12 @@
   "note": "12:00 CET; Mission Cities must lead"
  },
  {
-  "id": "uwwtd-epr-exemptions",
-  "date": "2027-01-06",
+  "id": "biogenic-carbon-buildings-consultation",
+  "date": "2026-12-10",
   "kind": "Consultation",
-  "title": "Call for evidence: exemptions from producer payments for urban wastewater treatment",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17993-Exemption-from-extended-producer-responsibility-concerning-urban-wastewater-treatment_en",
-  "note": "European Commission, Have Your Say"
+  "title": "Certification of biogenic carbon storage in buildings",
+  "url": "https://climate.ec.europa.eu/index_en",
+  "note": "Public consultation, DG Climate Action"
  },
  {
   "id": "data-centres-mps-consultation",
@@ -56,12 +40,28 @@
   "note": "European Commission, DG Energy; energy, grids, emissions, water"
  },
  {
-  "id": "horizon-bridging-climate-resilience",
-  "date": "2027-01-16",
+  "id": "eucf-call-8",
+  "date": "2026-12-21",
   "kind": "Call",
-  "title": "Horizon Bridging call: climate preparedness and resilience solutions closer to market",
-  "url": "https://cor.europa.eu/en/news/green-deal-funding-alert-november-2026",
-  "note": "3 projects, €5–20m each; see Funding & Tenders portal"
+  "title": "European City Facility call 8 (€60,000 per municipality)",
+  "url": "https://www.eucityfacility.eu/calls/call-8",
+  "note": "17:00 Brussels time"
+ },
+ {
+  "id": "klimaanpassung-kommunen-nrw",
+  "date": "2026-12-31",
+  "kind": "Call",
+  "title": "Klimaanpassung.Kommunen.NRW: local climate adaptation projects (first round)",
+  "url": "https://www.in.nrw/klimaanpassung-kommunen",
+  "note": "North Rhine-Westphalia only; projects under €200,000; page lists both 14:00 and 23:59"
+ },
+ {
+  "id": "uwwtd-epr-exemptions",
+  "date": "2027-01-06",
+  "kind": "Consultation",
+  "title": "Call for evidence: exemptions from producer payments for urban wastewater treatment",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17993-Exemption-from-extended-producer-responsibility-concerning-urban-wastewater-treatment_en",
+  "note": "European Commission, Have Your Say"
  },
  {
   "id": "resilient-cultural-heritage-preproposals",
@@ -78,6 +78,22 @@
   "title": "Urban Transitions Mission City2City call 3 (city exchanges)",
   "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/urban-transitions-mission-opens-its-third-city2city-call-cities-worldwide-2026-11-30_en",
   "note": "Cities ≥50,000 people, Global Covenant of Mayors signatories with a city-wide climate plan"
+ },
+ {
+  "id": "horizon-bridging-climate-resilience",
+  "date": "2027-01-16",
+  "kind": "Call",
+  "title": "Horizon Bridging call: climate preparedness and resilience solutions closer to market",
+  "url": "https://cor.europa.eu/en/news/green-deal-funding-alert-november-2026",
+  "note": "3 projects, €5–20m each; see Funding & Tenders portal"
+ },
+ {
+  "id": "pci-pmi-candidates-consultation",
+  "date": "2027-03-15",
+  "kind": "Consultation",
+  "title": "Candidate EU priority energy infrastructure projects (PCI/PMI list)",
+  "url": "https://energy.ec.europa.eu/resources/consultations/consultation-list-candidate-projects-common-interest-and-projects-mutual-interest-all-infrastructure-0_en",
+  "note": "European Commission, DG Energy; grids, storage, hydrogen, CO2 networks"
  },
  {
   "id": "green-capital-leaf-2029",

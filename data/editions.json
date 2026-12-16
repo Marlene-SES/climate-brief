@@ -1,5 +1,180 @@
 [
  {
+  "coverage": "Tue 15 – Wed 16 Dec",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:48:00+01:00",
+  "items": [
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "Proposal for a Circular Economy Act (PDF)",
+     "url": "https://environment.ec.europa.eu/document/download/501214c2-a695-4a9e-b979-b87fa0606d49_en?filename=CEA%20Regulation_0.pdf"
+    },
+    "id": "circular-economy-act-proposed",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "European Commission – DG Environment",
+     "url": "https://environment.ec.europa.eu/publications/circular-economy-act_en"
+    },
+    "summary": "The proposal would make it easier to reuse and recycle materials across the EU. When public bodies buy certain furniture or computer equipment, used or refurbished products would have to count for at least 30% of the quality points. Before large buildings (1,000 square metres or more) are demolished, owners would have to list which materials can be reused, starting three years after the law takes effect; a linked proposal sets a minimum landfill charge of €50 per tonne for non-hazardous waste. The European Parliament and national governments now have to negotiate the texts.",
+    "title": "European Commission presents the Circular Economy Act, with new rules for public buyers",
+    "top": true,
+    "why": "Cities would be affected as buyers, as building owners and through local waste services. The landfill charge would raise the cost of dumping waste, but the income would have to go into things like separate collection and sorting."
+   },
+   {
+    "date": "10 Dec",
+    "full": null,
+    "heat": true,
+    "id": "germany-cooling-planning-duty",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "German Bundestag (German)",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-waermeplanung-1243978"
+    },
+    "summary": "The German Bundestag changed the heat planning law on 10 December. Municipalities with more than 45,000 residents must add a plan for cooling supply when they update their local heat plan, while those with up to 15,000 residents can use a simpler heat planning procedure. The Bundestag also asked the government to look at funding for municipal cooling infrastructure. The energy package is on the agenda of the Bundesrat, the upper house, on 18 December.",
+    "title": "Germany: municipalities with more than 45,000 people must plan for cooling",
+    "why": "Cooling becomes part of official local energy planning, not only of emergency heat plans. Larger German cities can start now to collect data on where cooling will be needed and which shared or renewable sources could provide it."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "Procedure file 2025/0420(COD)",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)"
+    },
+    "id": "parliament-car-co2-position",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "European Parliament press room",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars"
+    },
+    "summary": "With 363 votes in favour, the Parliament backed a 95% cut in CO2 from new cars by 2035, instead of the 100% in today's law. Up to 7.5 percentage points of this could be covered by credits for low-carbon steel made in the EU; for vans the target would be 80%. In a separate vote, it chose non-binding national targets for clean company cars. Talks on a final car law can start only once national governments agree their own position; their ambassadors meet on 17 December.",
+    "title": "European Parliament votes for weaker CO2 rules for new cars and vans",
+    "why": "A slower switch to electric cars would make it harder for cities to meet transport emission and clean air goals. It also makes demand for charging points less certain."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "Consultation page",
+     "url": "https://energy.ec.europa.eu/resources/consultations/consultation-list-candidate-projects-common-interest-and-projects-mutual-interest-all-infrastructure-0_en"
+    },
+    "id": "pci-pmi-consultation",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "European Commission – DG Energy",
+     "url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en"
+    },
+    "summary": "The European Commission opened a 12-week consultation on projects that could become EU priority projects, known as Projects of Common Interest (within the EU) and Projects of Mutual Interest (with neighbouring countries). It covers power lines, electricity storage, smart grids, hydrogen and CO2 networks. Comments are open until 15 March 2027, and the Commission aims to adopt the list by the end of 2027.",
+    "title": "EU asks for views on the next list of priority energy infrastructure projects",
+    "why": "Cities and regions along planned routes can comment early on projects that affect their land, residents and energy supply."
+   },
+   {
+    "date": "closes 31 Dec",
+    "full": {
+     "label": "Funding announcement (German, PDF)",
+     "url": "https://www.in.nrw/lw_resource/datapool/systemfiles/elements/files/1e539462-c9e5-11f0-ad78-fa163ebab5e5/current/document/20251124_final_klimaanpassung.kommunen_0.pdf"
+    },
+    "heat": true,
+    "id": "nrw-climate-adaptation-call-closing",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "Innovationsförderagentur NRW (German)",
+     "url": "https://www.in.nrw/klimaanpassung-kommunen"
+    },
+    "summary": "The German state's programme Klimaanpassung.Kommunen.NRW offers about €33 million from EU and state funds for small climate adaptation projects costing less than €200,000. It pays for measures such as shade, greener school yards, green roofs, drinking water points and rainwater storage. Grants cover up to 90% of costs, depending on the applicant. The page gives two different closing times on 31 December (14:00 and 23:59), so applicants should aim for the earlier one.",
+    "title": "North Rhine-Westphalia: funding round for local heat and flood protection closes on 31 December",
+    "why": "It suits quick, visible measures against heat and heavy rain. Municipalities in the state can submit up to two applications each."
+   },
+   {
+    "date": "14 Dec",
+    "full": {
+     "label": "TNO study on Amsterdam household bills (PDF)",
+     "url": "https://publications.tno.nl/publication/34647334/AeKyGqGl/TNO-2026-19487.pdf"
+    },
+    "id": "tno-district-heating-energy-poverty",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "TNO",
+     "url": "https://www.tno.nl/en/newsroom/2026/12/district-heating-energy-poverty/"
+    },
+    "summary": "The Dutch research institute TNO looked at what happens when homes move from gas to district heating, where heat is piped in from a shared source. In Amsterdam, housing association tenants would pay an estimated €190–240 more per year, and private renters €440–480 more if their rent is not adjusted. About 7,500 more low-income households in the city would spend over 8% of their income on energy. Fixed network fees, which do not fall when people use little heat, are one main reason.",
+    "title": "Dutch studies: switching to district heating can push more households into energy poverty",
+    "why": "District heating can be the cheapest option for society and still cost some residents more. Cities planning heat networks may need to look at fixed fees, rents and insulation from the start."
+   },
+   {
+    "date": "15 Dec",
+    "full": null,
+    "id": "netherlands-hidden-energy-poverty",
+    "importance": "notable",
+    "section": "cities",
+    "source": {
+     "name": "NL Times",
+     "url": "https://nltimes.nl/2026/12/15/dutch-government-sets-aside-eur10-million-help-households-hidden-energy-poverty"
+    },
+    "summary": "The Dutch government will spend €10 million next year on people who use very little energy because they cannot afford more. Their low use means they do not qualify for the national Emergency Energy Fund, even if their homes are cold. Municipalities will find these households, send energy coaches for small fixes such as draught strips, and help people apply for benefits.",
+    "title": "Netherlands sets aside €10 million for households in hidden energy poverty",
+    "why": "Energy poverty figures based only on high bills miss people who simply leave the heating off. The Dutch approach gives local governments the main role in finding them."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "State of the Climate 2026: report at a glance",
+     "url": "https://www.bom.gov.au/weather-and-climate/past-weather-and-climate/state-of-the-climate-2026/report-at-a-glance"
+    },
+    "heat": true,
+    "id": "australia-state-of-the-climate-2026",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "The New Daily (AAP)",
+     "url": "https://www.thenewdaily.com.au/news/weather/2026/12/15/state-of-the-climate-2026"
+    },
+    "summary": "The State of the Climate 2026 report by Australia's science agency CSIRO and its weather bureau says the country's land has warmed by 1.59°C since 1910. Extreme heat days rose from an average of 1.6 a year before 2000 to 14.4 a year in the past decade. Days that are both very hot and humid are also more common. Effects can be stronger in cities, especially at night.",
+    "title": "Australia's extreme heat days have risen about ninefold, national climate report says",
+    "why": "Hot nights and humid heat are especially hard on health, because the body cannot cool down. City heat plans that look only at daytime highs can miss this risk."
+   },
+   {
+    "date": "15 Dec",
+    "full": null,
+    "id": "industrial-accelerator-act-challenge",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14004/5/european-parliament-plenary-may-have-to-confirm-negotiating-mandate-on-industrial-accelerator-act"
+    },
+    "summary": "Two political groups, ECR on the right and The Left, have challenged the decision to start talks on the Industrial Accelerator Act, which committees backed on Monday. The full Parliament may therefore vote on 16 or 17 December. National governments' ambassadors are due to discuss their own position on 17 December, a day later than planned.",
+    "title": "EU clean industry law: full Parliament may have to vote this week",
+    "why": "The law would require a share of low-carbon, EU-made steel, cement and aluminium in public tenders from 2029. This week's steps decide whether talks can start early next year."
+   },
+   {
+    "date": "14 Dec",
+    "full": {
+     "label": "Economy ministry press release (German)",
+     "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-co2-differenzvertraege.html"
+    },
+    "id": "germany-carbon-contracts-round-2",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/germany-fund-13-industry-decarbonisation-projects-eur492-bln"
+    },
+    "summary": "The projects won the second round of Germany's carbon contracts, which cover the extra cost of cleaner production for 15 years. Most cut emissions by switching to electricity, five are in the chemical industry and two plan to capture and store CO2. The sum is an upper limit, as actual payments depend on carbon and energy prices. A third round is being prepared.",
+    "title": "Germany backs 13 industry projects with up to €4.92 billion to cut emissions",
+    "why": "Factories that switch to electricity need strong local grids. Municipalities and their utilities near these sites should expect higher power demand."
+   }
+  ],
+  "note": "EU countries' ambassadors are due to work on the car CO2 rules and the Industrial Accelerator Act on Thursday 17 December; a few items date from 10–14 December and were not covered in detail before.",
+  "overview": "The European Commission presented its Circular Economy Act, which would change how public bodies buy furniture and computers and how large buildings are demolished. The European Parliament backed weaker CO2 rules for new cars, and a new German law would make larger municipalities plan for cooling as well as heating.",
+  "weekend": false
+ },
+ {
   "coverage": "Mon 14 – Tue 15 Dec",
   "date": "2026-12-15",
   "generatedAt": "2026-12-15T06:48:00+01:00",
