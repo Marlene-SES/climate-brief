@@ -1,5 +1,182 @@
 [
  {
+  "coverage": "Wed 16 – Thu 17 Dec",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:00:00+01:00",
+  "items": [
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Economy ministry page on the bill, with the earlier draft of 3 December (German)",
+     "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261203-kwkg.html"
+    },
+    "id": "germany-kwkg-heat-networks",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "German Federal Government (German)",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/kraft-waerme-kopplung-novelle-2467176"
+    },
+    "summary": "The German cabinet approved a bill to extend the law that funds combined heat and power plants, which make electricity and heat together. New plants, heating and cooling networks and heat storage could get support if they start running by the end of 2033, and the maximum grant for networks would rise from €50 million to €100 million. Support for new power plants would become stricter, and very small units under 50 kilowatts would lose funding over time. The current law expires at the end of 2026, and the bill still has to go through parliament.",
+    "title": "Germany plans to double the maximum grant for new heating and cooling networks",
+    "top": true,
+    "why": "Municipal utilities would have a clearer basis for investing in district heating and heat storage, which many local heat plans rely on. The association of municipal utilities says the period to 2033 is far too short, and there may be a gap until the new law is passed."
+   },
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Directive (EU) 2024/1275 on the energy performance of buildings",
+     "url": "https://eur-lex.europa.eu/eli/dir/2024/1275/oj/eng"
+    },
+    "id": "buildings-directive-warnings",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "European Commission – DG Energy",
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en"
+    },
+    "summary": "Belgium, Denmark, Germany, Estonia, Greece, Italy, Latvia, Malta, Portugal and Romania have not fully put the EU law on the energy performance of buildings into national law. The deadline was 29 May 2026. They have two months to reply, after which the Commission can take them to the EU's top court. Separate warnings went to Estonia and Luxembourg on energy efficiency, and to Italy and Slovakia on electricity market rules that protect consumers.",
+    "title": "European Commission warns ten countries, including Germany, over the EU buildings law",
+    "why": "Until national rules are complete, cities and housing companies lack certainty about standards for renovation and new buildings. The missing electricity rules also matter for energy poverty, as they include stronger protection against being cut off."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "Study in Earth's Future",
+     "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008186"
+    },
+    "heat": true,
+    "id": "las-vegas-shade-vs-reflective",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Eurasia Review (Desert Research Institute release)",
+     "url": "https://www.eurasiareview.com/15122026-to-help-desert-city-dwellers-cope-with-heat-shade-is-the-best-defense/"
+    },
+    "summary": "Researchers led by the Desert Research Institute used computer models to test ways of cooling Las Vegas. Shade from street trees cut the time people spent in dangerous heat by 0.5 to 2 hours, depending on the group. Reflective walls and pavement made it 1.1 to 3.4 hours longer, because they bounce sunlight onto people. Adding reflective roofs to trees helped only slightly more than trees alone.",
+    "title": "Study: shade from trees protects people from heat better than reflective streets and walls",
+    "why": "Cooler air does not always mean less heat stress for people on the street. Cities should check how measures affect pedestrians and outdoor workers, though results from a desert city may not apply directly to Europe."
+   },
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Study in Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-80562-0"
+    },
+    "heat": true,
+    "id": "heat-child-mortality",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "Nature Portfolio – climate change research",
+     "url": "https://www.nature.com/subjects/climate-change"
+    },
+    "summary": "A new study in Nature Communications projects that rising heat could cause some low- and middle-income countries to miss a United Nations goal. The goal is to end preventable deaths of newborns and young children by 2030. This item is based on the journal's short summary; the full study is free to read.",
+    "title": "Study: rising heat could slow progress in preventing child deaths",
+    "why": "The study looks at poorer countries, but it is a reminder that young children need attention in heat planning everywhere, for example in day-care centres, schools and playgrounds."
+   },
+   {
+    "date": "16 Dec",
+    "full": null,
+    "id": "ten-e-ambassadors-approve",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/44/eu-council-confirms-agreement-reached-with-european-parliament-on-ten-e-regulation"
+    },
+    "summary": "Ambassadors of the EU countries backed the agreement reached with the European Parliament on 2 December on the TEN-E Regulation, the EU law on energy networks that cross borders. The European Commission would plan these grids using data from grid operators and national governments. Grid operators earn extra income when lines between countries are full; 30% of it would go to cross-border projects that ease these bottlenecks. The Parliament still has to approve the deal, with votes expected in 2027.",
+    "title": "EU countries approve the deal on planning cross-border energy networks",
+    "why": "Better links between countries can help to steady power prices and bring in more renewable electricity. Regions along planned routes should expect more EU-level planning."
+   },
+   {
+    "date": "16 Dec",
+    "full": null,
+    "id": "swiss-re-catastrophe-losses-2026",
+    "importance": "notable",
+    "section": "adaptation",
+    "source": {
+     "name": "Swiss Re press release via ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/global-insured-natural-catastrophe-losses-in-2026-fall-below-usd-100-billion-for-first-time-in/70677723"
+    },
+    "summary": "The reinsurance company Swiss Re estimates that natural disasters caused $210 billion in economic losses worldwide in 2026. Insured losses fell to $90 billion from $112 billion in 2025, mainly because of a very quiet Atlantic hurricane season. Europe had its third most expensive year for severe thunderstorms, with over $7 billion in insured losses in Germany, France, Italy and Switzerland. Drought caused at least $1.5 billion in insured farm losses, with heat and drought especially intense in Spain and France.",
+    "title": "Disaster losses fell worldwide in 2026, but storms and drought hit Europe hard",
+    "why": "Hail, flash floods and drought are costly local risks, even in a year that looks calm worldwide. The figures can support the case for investing in prevention."
+   },
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Eurostat news article",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261216-1"
+    },
+    "id": "eu-energy-use-2025",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/eu-affairs/2453155/eu-energy-use-climbs-widening-gap-to-2030-emissions-goals/"
+    },
+    "summary": "Total EU energy use, including losses in production and transport, rose by 0.9% in 2025, according to the EU statistics office Eurostat. It is now 22.2% above the 2030 target, compared with 21.0% a year earlier. Energy used directly by homes, businesses and transport rose by 0.2% and is 17.6% above its target. Even so, total use was the second lowest since records began in 1990.",
+    "title": "EU energy use rose slightly in 2025, moving further from the 2030 target",
+    "why": "Saving energy is going too slowly. Renovating buildings, cleaner heating and better public transport are areas where cities can make a difference."
+   },
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "AGEB preliminary analysis (German)",
+     "url": "https://ag-energiebilanzen.de/der-energieverbrauch-ist-2026-deutlich-gesunken/"
+    },
+    "id": "germany-energy-emissions-2026",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/higher-oil-prices-cut-germanys-2026-energy-emissions-35-percent-preliminary-data"
+    },
+    "summary": "Early figures from the energy statistics group AGEB show that Germany used 3% less energy in 2026, the lowest amount since at least 1990. Oil use fell by 11% as prices rose after the closure of the Strait of Hormuz. Renewables grew to 22.4% of all energy used, but the use of hard coal and brown coal also went up.",
+    "title": "Germany's energy emissions fell about 3.5% in 2026, mainly because oil was expensive",
+    "why": "Part of the drop comes from high prices rather than lasting change, so it could reverse. High prices also weigh on households, which makes local energy advice and support important."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "EU Solar Market Outlook 2026–2030",
+     "url": "https://www.solarpowereurope.org/insights/outlooks/eu-solar-market-outlook-2026-2030"
+    },
+    "id": "eu-solar-record-2026",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "SolarPower Europe",
+     "url": "https://www.solarpowereurope.org/press-releases/new-report-eu-solar-breaks-generation-and-installation-records-easing-the-impact-of-europe-s-energy-crisis"
+    },
+    "summary": "Solar is expected to provide about 15% of EU electricity in 2026, a record, according to the industry group SolarPower Europe. It was the largest source of power from May to August. New installations reached a record 69.2 gigawatts but grew by only 0.1%, and the group expects a 12% drop in 2027. Home rooftop solar is struggling as support schemes are cut, and full grids are another obstacle.",
+    "title": "EU solar power hits a record, but home rooftop systems are under pressure",
+    "why": "Cities that count on rooftop solar may need to do more themselves, for example through public buildings, local advice and energy communities."
+   },
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Study in Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-79964-x"
+    },
+    "id": "nature-shortens-overshoot",
+    "importance": "notable",
+    "section": "science",
+    "source": {
+     "name": "EurekAlert (Conservation International)",
+     "url": "https://www.eurekalert.org/news-releases/1156176"
+    },
+    "summary": "Faster action to protect and restore nature and to manage farmland and forests better could cut the time above 1.5°C from 68 to 32 years. It could also lower peak warming by 0.06 to 0.13°C. Land use would have to absorb more greenhouse gases than it releases by 2035. The authors, from Conservation International, the Potsdam Institute for Climate Impact Research and Global Optimism, stress that this cannot replace cutting fossil fuels.",
+    "title": "Study: protecting nature could halve the time the world spends above 1.5°C of warming",
+    "why": "The result supports protecting forests, wetlands and farmland around cities as part of climate plans, alongside cutting emissions from heating, power and transport."
+   }
+  ],
+  "note": "EU countries' ambassadors discuss the car CO2 rules and the Industrial Accelerator Act this afternoon, and the European Parliament is expected to vote on its mandate for the second one this week; no results were available yet. No new funding calls for cities were found.",
+  "overview": "The German government wants to extend funding for heating and cooling networks and heat storage until 2033 and double the maximum grant for networks. The European Commission has warned ten countries, including Germany, for not fully putting the EU buildings law into national law.",
+  "weekend": false
+ },
+ {
   "coverage": "Tue 15 – Wed 16 Dec",
   "date": "2026-12-16",
   "generatedAt": "2026-12-16T06:48:00+01:00",
