@@ -56,6 +56,14 @@
   "note": "North Rhine-Westphalia only; projects under €200,000; page lists both 14:00 and 23:59"
  },
  {
+  "id": "kfw-444-natural-climate-municipalities",
+  "date": "2026-12-31",
+  "kind": "Call",
+  "note": "Germany; 50% grant, 80% for municipalities with weak finances; check with KfW that funds remain",
+  "title": "Natürlicher Klimaschutz in Kommunen (KfW 444): trees, green spaces, unsealing",
+  "url": "https://www.bundesumweltministerium.de/programm/natuerlicher-klimaschutz-in-kommunen"
+ },
+ {
   "id": "uwwtd-epr-exemptions",
   "date": "2027-01-06",
   "kind": "Consultation",
@@ -96,6 +104,14 @@
   "note": "3 projects, €5–20m each; see Funding & Tenders portal"
  },
  {
+  "id": "renewable-fuels-certification-feedback",
+  "date": "2027-01-28",
+  "kind": "Consultation",
+  "note": "European Commission, DG Energy",
+  "title": "Draft EU rules on sustainability certification of renewable fuels (feedback)",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364-Renewable-fuels-sustainability-certification-update-of-implementing-act-_en"
+ },
+ {
   "id": "pci-pmi-candidates-consultation",
   "date": "2027-03-15",
   "kind": "Consultation",
@@ -104,11 +120,27 @@
   "note": "European Commission, DG Energy; grids, storage, hydrogen, CO2 networks"
  },
  {
+  "id": "horizon-cl5-2027-02-energy",
+  "date": "2027-03-31",
+  "kind": "Call",
+  "note": "HORIZON-CL5-2027-02; single stage, 17:00 Brussels time",
+  "title": "Horizon Europe batteries and energy call 2027 (€222.98m)",
+  "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/eur-22298-million-available-horizon-europe-batteries-and-energy-call_en"
+ },
+ {
   "id": "green-capital-leaf-2029",
   "date": "2027-04-05",
   "kind": "Call",
   "title": "European Green Capital and Green Leaf Awards 2029 (applications)",
   "url": "https://environment.ec.europa.eu/topics/urban-environment/european-green-capital-award/applying-awards_en",
   "note": "Green Capital: cities >100,000 (€600,000); Green Leaf: >20,000 (€200,000)"
+ },
+ {
+  "id": "horizon-cl5-2027-03-transport",
+  "date": "2027-04-14",
+  "kind": "Call",
+  "note": "HORIZON-CL5-2027-03; opened 15 December 2026",
+  "title": "Horizon Europe clean transport and mobility call 2027 (€131m)",
+  "url": "https://cinea.ec.europa.eu/news-events/news/horizon-europe-eur184-million-available-new-clean-transport-mobility-and-battery-research-projects-2026-12-15_en"
  }
 ]

@@ -1,5 +1,180 @@
 [
  {
+  "coverage": "Thu 17 – Fri 18 Dec",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T06:47:00+01:00",
+  "items": [
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Croatia's Social Climate Plan, with legal decision and annexes",
+     "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/funding/social-climate-fund/social-climate-fund-national-plans/croatias-social-climate-plan_en"
+    },
+    "id": "social-climate-plans-nl-hr",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "European Commission – Dutch Social Climate Plan",
+     "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/funding/social-climate-fund/social-climate-fund-national-plans/netherlands-social-climate-plan_en"
+    },
+    "summary": "The European Commission approved two national plans under the Social Climate Fund, which is mainly paid for by the EU carbon market. The Dutch plan (€959 million) includes renovation loans of up to €10,000, help to buy used electric cars, and an end to the least efficient rental homes (labels E, F and G) from 2029. The Croatian plan (€1.68 billion) pays the full renovation costs of 5,390 family homes and helps vulnerable households join energy communities. Most applications should open in the second half of 2027.",
+    "title": "EU approves plans to cut energy and transport costs for vulnerable people in the Netherlands and Croatia",
+    "top": true,
+    "why": "Dutch municipalities can apply for money for energy coaches and for teams that make small home repairs. Cities in other countries can use both plans as examples of what the fund can pay for."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "id": "parliament-confirms-iaa-mandate",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "European Parliament press room",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/made-in-europe-meps-ready-to-start-negotiations"
+    },
+    "summary": "The full Parliament backed its position on the Industrial Accelerator Act, a planned EU law to support cleaner industry, by 318 votes to 185, with 20 abstentions. The vote was needed because two political groups had objected. The law would favour EU-made and low-carbon products in public contracts and support schemes in certain key sectors. Talks can start once national governments agree their own position.",
+    "title": "European Parliament confirms its position on EU-made, low-carbon products in public contracts",
+    "why": "Cities and their companies are major public buyers. Parliament's position is now settled, so buying teams can start to look at what the rules could mean for future tenders."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "id": "governments-stall-cars-iaa",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "ANSA (Italian)",
+     "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-si-torna-al-tavolo_c6f0e87e-1c63-404d-a71c-dfd903b6cc7d.html"
+    },
+    "summary": "Ambassadors of the EU countries broke off talks on Thursday without a deal on CO2 limits for new cars and vans, or on the Industrial Accelerator Act. Ireland, which chairs the talks, suggested changes in the evening. One would give van makers a five-year average for 2030 to 2034; another would count car parts from Japan and South Korea as European until 2030. The ambassadors meet again today at 10:00.",
+    "title": "EU governments again fail to agree on car CO2 rules and 'Made in Europe' criteria",
+    "why": "Until governments agree, talks with the Parliament cannot begin. Cities still lack clear signals on how fast electric cars and vans will spread and how many charging points they will need."
+   },
+   {
+    "date": "15 Dec",
+    "full": {
+     "label": "Study in Communications Earth & Environment",
+     "url": "https://doi.org/10.1038/s43247-026-04193-5"
+    },
+    "heat": true,
+    "id": "heatwaves-low-rivers-europe",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "EurekAlert (Helmholtz-Zentrum Hereon)",
+     "url": "https://www.eurekalert.org/news-releases/1156333"
+    },
+    "summary": "Researchers at the Climate Service Center Germany compared summers in 1961–1990 with those in 1991–2020. In Germany, France, the Benelux countries, Austria, the Alps and parts of Poland and the Czech Republic, these double events became three to four times as frequent and lasted about three times as long. The trend is strongest in the Alps, where snow cover and glaciers are shrinking.",
+    "title": "Study: heatwaves and very low rivers now hit parts of Europe together three to four times as often",
+    "why": "Heat and low water together affect drinking water, river shipping, industry and power supply at the same time. Cities should plan for both at once, not in separate heat and water plans."
+   },
+   {
+    "date": "17 Dec",
+    "full": {
+     "label": "Study in the journal Cities",
+     "url": "https://doi.org/10.1016/j.cities.2026.107514"
+    },
+    "heat": true,
+    "id": "spain-building-heat-vulnerability",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Mapping Ignorance",
+     "url": "https://mappingignorance.org/2026/12/17/vulnerability-to-heatwaves-varies-greatly-within-cities/"
+    },
+    "summary": "Researchers mapped how vulnerable each building and public open space is to heatwaves in Bilbao, Madrid and Cáceres. They combined data on residents, buildings and surroundings, such as nearby green areas and shade. Risk differs greatly within each city, and low-income and older residents are more vulnerable.",
+    "title": "Spanish study maps who is most at risk from heat, building by building",
+    "why": "Maps at this level show which homes to renovate first and where shade is most needed. They also show that income matters, not just temperature."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "heat": true,
+    "id": "uk-warmest-year-2026",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "BBC News via Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/2026-warmest-ever-uk-met-005125466.html"
+    },
+    "summary": "The UK's weather service, the Met Office, expects an average temperature of 10.24°C for 2026, based on early figures. That would beat the record set only last year. The year also brought record-breaking heat in May and August, and 1,350 wildfires across England and Wales.",
+    "title": "2026 will be the UK's warmest year on record",
+    "why": "Records are now falling in back-to-back years, even in a country with a mild climate. Northern European cities also need plans for hot homes, dry summers and wildfire."
+   },
+   {
+    "date": "closes 31 Dec",
+    "full": {
+     "label": "KfW programme leaflet (German, PDF)",
+     "url": "https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000005070_M_444.pdf"
+    },
+    "id": "kfw-444-natural-climate-closing",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "German Federal Environment Ministry (German)",
+     "url": "https://www.bundesumweltministerium.de/programm/natuerlicher-klimaschutz-in-kommunen"
+    },
+    "summary": "The federal programme 'Natürlicher Klimaschutz in Kommunen' (natural climate protection in municipalities) takes applications until 31 December 2026. It pays 50% of eligible costs, or 80% for municipalities with weak finances. It covers tree planting, nature-friendly care of green spaces, small green areas and opening up sealed ground. Applications go to the state development bank KfW. The ministry's page, last updated in July, does not mention an extension.",
+    "title": "Germany: grants for city trees, small parks and removing paved surfaces close on 31 December",
+    "why": "This is a last chance under the current rules for projects that also help with heat and heavy rain. Municipalities should check with KfW first that money is still available."
+   },
+   {
+    "date": "16 Dec",
+    "full": {
+     "label": "Supply security report (German, PDF)",
+     "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/V/versorgungssicherheit/bericht.pdf?__blob=publicationFile&v=20"
+    },
+    "id": "germany-supply-security-report",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Bundesnetzagentur (German)",
+     "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html?nn=660040"
+    },
+    "summary": "The German government adopted a report by the Federal Network Agency on how secure the electricity supply is. It estimates that 11 to 25.3 gigawatts of new power plants will be needed by 2035. Even then, the target for reliable supply would be missed from 2032, although the expected shortfall is small. Heat pumps and electric cars that can shift their use, together with storage and stronger grids, could reduce the need for new plants.",
+    "title": "Germany needs more backup power plants and more flexible demand, regulator says",
+    "why": "Local batteries, heat storage and smart charging can help keep supply secure. Municipal utilities should also watch the rules for the next power plant tenders and for a planned long-term market for backup capacity."
+   },
+   {
+    "date": "17 Dec",
+    "full": {
+     "label": "Coal 2026 report",
+     "url": "https://www.iea.org/reports/coal-2026"
+    },
+    "id": "iea-coal-2026",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "International Energy Agency",
+     "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices"
+    },
+    "summary": "The International Energy Agency (IEA) says the crisis in the Strait of Hormuz pushed up gas prices, so some countries burned more coal for power. India had the largest increase, about 7%, after a weak monsoon cut hydropower and raised demand for cooling. Germany is also using more coal than forecast. The IEA expects world demand to stay almost flat and then fall slowly towards the end of the decade.",
+    "title": "World coal use rises slightly in 2026 as gas becomes more expensive",
+    "why": "Dependence on imported gas can push emissions up as well as bills. Saving energy and using local renewable heat and power protect cities from both."
+   },
+   {
+    "date": "17 Dec",
+    "full": {
+     "label": "Draft rules and feedback page",
+     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364-Renewable-fuels-sustainability-certification-update-of-implementing-act-_en"
+    },
+    "id": "renewable-fuels-certification-feedback",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "European Commission – DG Energy",
+     "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en"
+    },
+    "summary": "The European Commission published draft rules on how to prove that renewable fuels meet EU sustainability and emission standards. It wants to strengthen the current system after three years of experience. Feedback is open until 28 January 2027, and the final rules are expected in 2027.",
+    "title": "EU asks for views on stricter checks for renewable fuels",
+    "why": "This could matter for cities and utilities that use certified renewable fuels, for example in buses or heating plants. They may want to check what proof their suppliers will need."
+   }
+  ],
+  "note": "Written before two meetings today: EU ambassadors try again on the car and industry rules at 10:00, and Germany's upper house decides on the renewables, grid and heat planning laws. A few items date from 15–16 December and were not covered before.",
+  "overview": "The European Commission approved Dutch and Croatian plans worth over €2.6 billion to help people who struggle with energy and transport costs. The European Parliament confirmed its position on the clean industry law, but national governments again failed to agree on that law and on CO2 rules for cars.",
+  "weekend": false
+ },
+ {
   "coverage": "Wed 16 – Thu 17 Dec",
   "date": "2026-12-17",
   "generatedAt": "2026-12-17T07:00:00+01:00",
