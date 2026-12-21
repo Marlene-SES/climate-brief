@@ -1,5 +1,154 @@
 [
  {
+  "coverage": "Fri 18 – Mon 21 Dec",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:05:00+01:00",
+  "items": [
+   {
+    "date": "18 Dec",
+    "full": {
+     "label": "Bundesrat summary of the law and the states' statement (German)",
+     "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/58.html"
+    },
+    "id": "bundesrat-clears-eeg-grid-laws",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Baltic Wind",
+     "url": "https://balticwind.eu/bundesrat-clears-germanys-eeg-2027-and-grid-connection-package-but-eu-state-aid-approval-is-still-missing/"
+    },
+    "summary": "The Bundesrat, where Germany's states are represented, let the 2027 renewable energy law (EEG) and the grid connection package pass on Friday. Most of the renewables law starts on 1 January 2027: new solar systems of up to 20 kilowatts keep a fixed payment if they start running by 2030, and 15% of wind tender volume is reserved for southern Germany for three years. The main support rules can only be used once the European Commission has approved them, and the current approval ends on 31 December.",
+    "title": "Germany's new renewables and grid laws clear the last vote, but EU approval is still missing",
+    "top": true,
+    "why": "Municipal utilities and community energy groups now know the rules, but should expect a possible gap in support in early 2027. The states also criticised that supplying renewable power directly to local users has not become much easier."
+   },
+   {
+    "date": "18 Dec",
+    "full": null,
+    "heat": true,
+    "id": "germany-heat-planning-law-final",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "Öko-Zentrum NRW (German)",
+     "url": "https://oekozentrum.nrw/aktuelles/detail/news/eeg-2027-und-netzpaket/"
+    },
+    "summary": "The Bundesrat also approved changes to the heat planning and energy efficiency laws. Municipalities must look at cooling supply when they first update their heat plan, but those with up to 45,000 residents are generally assumed not to need this. Places with up to 15,000 residents can use a simpler procedure and have until the end of 2028. The laws still have to be signed and published.",
+    "title": "Germany: heat planning law with new cooling rules gets final approval",
+    "why": "Larger cities should plan time and data for cooling in their next heat plan update. Energy communities and citizens' groups with a project outline can also ask for an area to be checked for a heating network. Municipalities are exempt from the energy-saving duty for public bodies."
+   },
+   {
+    "date": "18 Dec",
+    "full": null,
+    "id": "car-co2-iaa-last-chance",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+    },
+    "summary": "Friday's meeting of EU ambassadors was cancelled after Germany, France and Italy made a surprise joint proposal. It would count cars that run only on carbon-neutral fuels from 2030, up to 25% in 2035, and set an 80% CO2 cut for new vans by 2035. The other countries asked for more time. Both laws are due back on the table today; if there is no deal, Lithuania takes over the talks when it starts chairing in January.",
+    "title": "EU countries get one last chance today on car CO2 rules and the clean industry law",
+    "why": "Cities still do not know how fast electric vehicles will spread. They also do not know when rules on EU-made, low-carbon materials in public tenders will be settled."
+   },
+   {
+    "date": "18 Dec",
+    "full": null,
+    "id": "germany-electricity-tax-cut-2027",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Bundesrat (German)",
+     "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01b.html"
+    },
+    "summary": "The Bundesrat approved a cut in electricity tax from 2.05 cents to 0.1 cents per kilowatt-hour, the lowest rate the EU allows. It starts on 1 January 2027 and applies to households and to companies that did not already pay the lower rate. Including value added tax, the saving is up to 2.3 cents per kilowatt-hour. The cut is limited to one year, and the states want it to become permanent.",
+    "title": "Germany cuts electricity tax for all households and businesses in 2027",
+    "why": "Cheaper electricity makes heat pumps and electric cars a little more attractive and eases bills slightly. Because it ends after 2027, cities should not build long-term cost plans on it."
+   },
+   {
+    "date": "17 Dec",
+    "full": {
+     "label": "Euronews on the gas and biomass criticism",
+     "url": "https://www.euronews.com/2026/12/18/eu-climate-fund-sends-314-million-to-gas-and-biomass-projects-despite-green-investment-pus"
+    },
+    "id": "modernisation-fund-december-2026",
+    "importance": "notable",
+    "section": "funding",
+    "source": {
+     "name": "The European Sting (Commission press release)",
+     "url": "https://europeansting.com/2026/12/18/modernisation-fund-disburses-e2-7-billion-to-10-eu-member-states-for-clean-energy-investments/"
+    },
+    "summary": "The money comes from the EU carbon market through the Modernisation Fund and supports 36 investments in countries such as Romania, Poland and Czechia. Examples include energy upgrades for about 20,000 Czech homes, for Greek schools and hospitals, and electric district heating in Latvia. The campaign group Bankwatch says €314 million goes to gas and wood-burning plants in Poland and Czechia, which it criticises.",
+    "title": "EU pays out €2.72 billion for cleaner energy in ten lower-income countries",
+    "why": "National governments choose the projects, so cities in these countries need to reach their ministries early. Public buildings, housing and heating networks are clearly among the things the fund pays for."
+   },
+   {
+    "date": "16 Dec",
+    "full": null,
+    "id": "ieefa-household-gas-prices-2027",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "IEEFA",
+     "url": "https://ieefa.org/resources/eu-household-gas-prices-could-rise-further-2027"
+    },
+    "summary": "The research group IEEFA says wholesale gas cost about €89 per megawatt-hour in November, almost double the June price. If December prices hold and suppliers pass on half of the rise, a household using 10,000 kilowatt-hours a year would pay about €221 more, or €1,324 in total. Fixed contracts have delayed the effect so far. Prices have eased in December, but a cold spell could change that.",
+    "title": "Analysis: EU household gas bills could reach a record in 2027",
+    "why": "More households could struggle with bills next year. Local energy advice, insulation and heat pumps are the most direct protection, and social services may want to prepare for more requests for help."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "heat": true,
+    "id": "mykolaiv-adaptation-plan",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Korabelov.info",
+     "url": "https://korabelov.info/en/2026/12/647528/on-paper-it-s-already-cooler-mykolaiv-approves-climate-change-adaptation-plan/"
+    },
+    "summary": "The city council approved the plan with 30 votes to one. It includes more trees, shaded places to rest, better rainwater drainage, reuse of rainwater and small solar plants at schools. In a survey of 1,448 residents, almost 60% reported headaches, weakness or poor sleep during heatwaves and air pollution. The plan was developed in an EU-funded Black Sea project, but it has no cost estimates or deadlines, and the city still has to find money for it.",
+    "title": "Ukrainian city of Mykolaiv adopts a climate adaptation plan with shade, trees and rainwater reuse",
+    "why": "It shows that cities can plan for heat and water shortage even in wartime. It also shows a common gap: a plan needs costs, dates and clear responsibilities before it can attract funding."
+   },
+   {
+    "date": "20 Dec",
+    "full": {
+     "label": "AAP report on warnings and local help",
+     "url": "https://aapnews.aap.com.au/news/states-facing-pre-christmas-heatwave-amid-warnings"
+    },
+    "heat": true,
+    "id": "australia-pre-christmas-heatwave",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/bureau-of-meteorology-warns-aussies-face-hottest-night-in-eight-years-as-heatwave-sweeps-five-states-230146233.html"
+    },
+    "summary": "Australia's weather bureau has issued warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. Melbourne is forecast to reach 41°C on Tuesday, after a night that cools only to about 27°C, its warmest in more than eight years. Parts of South Australia face the highest level of fire danger. Cooler weather should reach the south-east on Wednesday.",
+    "title": "Heatwave warnings in five Australian states before Christmas",
+    "why": "South Australia is extending services for homeless people and opening places to shelter from the heat, and Victoria's health chief asks people to check on older people living alone. European cities can plan the same steps for hot nights."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "id": "uk-ten-year-plan-energy",
+    "importance": "notable",
+    "section": "policy",
+    "source": {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
+    },
+    "summary": "The British government published a long-term plan called 'Hope for Britain'. It moves money meant for capturing and storing CO2 to energy-efficient council homes, described as an extra £20 billion over ten years. It also aims to cut the upfront cost of a heat pump by 20% within 18 months and to offer cheaper power to people living near wind farms. Environmental groups criticised the lack of new measures to cut emissions.",
+    "title": "UK 10-year plan: more money for efficient council homes, few new climate policies",
+    "why": "The plan links climate goals to social housing and local benefits from wind power. Cities elsewhere can watch whether cheaper power near wind farms increases public support."
+   }
+  ],
+  "note": "A quiet weekend for EU news and new climate science. The European City Facility call (€60,000 per municipality) closes today at 17:00 Brussels time. Two new EU consultations, on single-use packaging and aviation fuels, are in the deadline list. A few items date from 16–17 December and were not covered before.",
+  "overview": "Germany's upper house cleared a large energy package on Friday, covering renewables, grids, heat planning and a one-year cut in electricity tax. EU countries again failed to agree on CO2 rules for cars and on the clean industry law, and their ambassadors have one last chance today before the Irish chairmanship ends.",
+  "weekend": true
+ },
+ {
   "coverage": "Thu 17 – Fri 18 Dec",
   "date": "2026-12-18",
   "generatedAt": "2026-12-18T06:47:00+01:00",

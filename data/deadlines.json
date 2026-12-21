@@ -88,6 +88,14 @@
   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19074-Environmental-Footprint-methods-2026-update_en"
  },
  {
+  "id": "single-use-packaging-guidelines",
+  "date": "2027-01-14",
+  "kind": "Consultation",
+  "note": "European Commission, DG Environment; to be extended in early January",
+  "title": "Call for evidence: guidelines on single-use packaging restrictions from 2030",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156-Guidelines-for-implementing-the-rules-on-restrictions-of-packaging-formats_en"
+ },
+ {
   "id": "utm-city2city-call-3",
   "date": "2027-01-15",
   "kind": "Call",
@@ -102,6 +110,14 @@
   "title": "Horizon Bridging call: climate preparedness and resilience solutions closer to market",
   "url": "https://cor.europa.eu/en/news/green-deal-funding-alert-november-2026",
   "note": "3 projects, €5–20m each; see Funding & Tenders portal"
+ },
+ {
+  "id": "refueleu-aviation-revision",
+  "date": "2027-01-25",
+  "kind": "Consultation",
+  "note": "European Commission, DG Mobility and Transport",
+  "title": "Call for evidence: simpler EU rules on sustainable aviation fuels (ReFuelEU Aviation)",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073-Sustainable-aviation-fuels-targeted-revision-and-simplification-of-the-ReFuelEU-Aviation-Regulation_en"
  },
  {
   "id": "renewable-fuels-certification-feedback",
