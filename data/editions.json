@@ -1,5 +1,74 @@
 [
  {
+  "coverage": "Mon 21 – Tue 22 Dec",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:05:00+01:00",
+  "items": [
+   {
+    "date": "21 Dec",
+    "full": null,
+    "id": "car-co2-iaa-no-deal-lithuania",
+    "importance": "high",
+    "section": "policy",
+    "source": {
+     "name": "Eunews",
+     "url": "https://www.eunews.it/en/2026/12/21/eu-27-fail-to-reach-deal-on-the-automotive-sector-and-made-in-europe-files-pass-to-lithuanian-presidency/"
+    },
+    "summary": "Ambassadors of the 27 EU countries met on Monday morning but could not agree a common position on new CO2 limits for cars and vans or on the Industrial Accelerator Act, a planned law to favour EU-made, low-carbon products. Ireland, which chairs the talks until the end of December, said the positions had come close on most points, but its last compromise was not enough. Lithuania takes over on 1 January 2027, and the countries must agree before talks with the European Parliament can start.",
+    "title": "EU countries fail to agree on car CO2 rules and 'Made in Europe' law; talks move to 2027",
+    "top": true,
+    "why": "Cities will wait longer for clarity on how fast electric cars and vans will spread, which shapes plans for charging points and clean air. The rules on EU-made, low-carbon steel and cement in public tenders are also delayed."
+   },
+   {
+    "date": "22 Dec",
+    "full": null,
+    "heat": true,
+    "id": "australia-heatwave-peak-fire-danger",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/catastrophic-fire-threats-among-concerns-for-australian-heatwave/1zajr5tun"
+    },
+    "summary": "Temperatures of about 41°C are forecast for Melbourne, 40°C for Adelaide and 38°C for Hobart, and some weather stations may set December records. All of South Australia has a total fire ban, with the highest level, 'catastrophic', on three peninsulas; fire services call it the state's most severe forecast since the deadly 2019 fires. A cooler change with storms is due to move east from Tuesday afternoon into Wednesday.",
+    "title": "Australian heatwave peaks today, with the worst fire danger in South Australia since 2019",
+    "why": "Health officials ask people at risk to stay cool, drink water and move activities away from the hottest hours. European cities can learn from how heat, fire and storm warnings are combined in one short, clear message."
+   },
+   {
+    "date": "21 Dec",
+    "full": null,
+    "id": "eurostat-renewables-2025",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261221-1"
+    },
+    "summary": "Renewable energy made up 26.6% of the energy the EU used in 2025, up 1.4 percentage points from 2024, according to the EU statistics office Eurostat. The EU target for 2030 is 42.5%, so the share would have to rise by about 3.2 points every year from now on. Sweden (67.4%), Finland (54.1%) and Latvia (48.2%) had the highest shares; Belgium (14.9%), Slovakia (16.9%) and Ireland (17.3%) the lowest.",
+    "title": "Renewables covered 26.6% of EU energy use in 2025, far from the 2030 goal",
+    "why": "Growth is far too slow, above all in heating, transport and industry, not only in electricity. Local heat plans, heat networks and building renovation are some of the places where cities can speed things up."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "heat": true,
+    "id": "buildings-traffic-urban-heat",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "KJZZ",
+     "url": "https://www.kjzz.org/science/2026-12-17/traffic-electricity-use-add-to-urban-heat-island-more-than-previously-known-nau-study-finds"
+    },
+    "summary": "Researchers at Northern Arizona University mapped the heat released by human activity in almost 350 US cities. Energy used in homes and other buildings caused about two-thirds of this human-made heat, and vehicles about 30%. In Phoenix, air conditioning was the largest single source because it uses so much power. This item is based on a local news report; the paper itself was not available.",
+    "title": "Study: heat from buildings and traffic adds more to city heat than thought",
+    "why": "Air conditioning can make streets hotter for people outside. Efficient buildings, shade and less car traffic can cut both energy use and local heat, so cities should plan cooling and heat protection together."
+   }
+  ],
+  "note": "A quiet pre-Christmas day: no new EU consultations, funding calls or major climate reports were found. The European Commission has still not announced its state aid approval for Germany's new renewables law; the current approval ends on 31 December.",
+  "overview": "EU countries again failed to agree on CO2 rules for new cars and on the 'Made in Europe' clean industry law, so both files pass to Lithuania, which chairs EU talks from 1 January. New EU statistics show renewables covered 26.6% of energy use in 2025, still far from the 2030 target, while south-eastern Australia faces its peak heat and extreme fire danger today.",
+  "weekend": false
+ },
+ {
   "coverage": "Fri 18 – Mon 21 Dec",
   "date": "2026-12-21",
   "generatedAt": "2026-12-21T07:05:00+01:00",
