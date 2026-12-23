@@ -1,5 +1,98 @@
 [
  {
+  "coverage": "Tue 22 – Wed 23 Dec",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:58:00+01:00",
+  "items": [
+   {
+    "date": "22 Dec",
+    "full": {
+     "label": "Call for evidence on Have Your Say",
+     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19936-European-heatwave-plan_en"
+    },
+    "heat": true,
+    "id": "european-heatwave-plan-call-for-evidence",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "European Commission – DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en"
+    },
+    "summary": "The European Commission opened a call for evidence on the European Heatwave Plan, open until 27 January 2027. The plan will focus on better heat warnings, health preparedness, cooling and adaptation in cities, and support for people most at risk; the Commission wants to adopt it between April and June 2027. Early figures from eight EU countries point to more than 35,000 heat-related deaths in the summer 2026 heatwaves.",
+    "title": "EU asks for views on its first European Heatwave Plan",
+    "top": true,
+    "why": "One of the questions is directly about what the EU can do to support national, regional and local authorities. Cities can share what worked in summer 2026, such as cool rooms or warning systems, and what money or data they were missing."
+   },
+   {
+    "date": "22 Dec",
+    "full": {
+     "label": "Draft rule on producing renewable hydrogen (feedback page)",
+     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19592-Renewable-fuels-of-non-biological-origin-production-criteria-update-_en"
+    },
+    "id": "hydrogen-rules-feedback",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "European Commission – DG Energy",
+     "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en"
+    },
+    "summary": "The European Commission published two draft rules on hydrogen made with electricity and opened them for feedback until 1 February 2027. The rule that producers must use power from new renewable plants ('additionality') would start in 2030 instead of 2028. The rule that they must match their use to renewable output hour by hour would start in 2035 instead of 2030, and countries could also count nuclear power under certain conditions.",
+    "title": "EU proposes more time for hydrogen makers to meet renewable power rules",
+    "why": "Looser rules could make hydrogen cheaper to produce, but may also mean it competes with homes and heat pumps for existing clean power. Municipal utilities with hydrogen plans should check how the changes affect their projects."
+   },
+   {
+    "date": "21 Dec",
+    "full": {
+     "label": "Study in Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-80888-9"
+    },
+    "heat": true,
+    "id": "record-heat-predicted-year-ahead",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "EurekAlert (Barcelona Supercomputing Center)",
+     "url": "https://www.eurekalert.org/news-releases/1156928"
+    },
+    "summary": "Researchers at the Barcelona Supercomputing Center, with the EU's Joint Research Centre and ETH Zurich, tested climate forecasts that start from today's observed conditions. In northern South America, western Africa and mainland Southeast Asia, these forecasts predicted years with record heat up to a year in advance, because records there cluster in El Niño years. With the current very strong El Niño, the authors expect large parts of the world to break temperature records in 2027.",
+    "title": "Study: record-breaking heat can sometimes be forecast up to a year ahead",
+    "why": "Year-ahead heat outlooks could help health services and cities prepare earlier. The skill is clearest in tropical regions, so European cities should not yet rely on it, but should expect another very hot year."
+   },
+   {
+    "date": "22 Dec",
+    "full": null,
+    "id": "germany-solar-tender-december",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Bundesnetzagentur (German)",
+     "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html"
+    },
+    "summary": "In the Federal Network Agency's last tender of 2026 for ground-mounted solar, 462 bids for 4,240 megawatts competed for 2,226 megawatts. 247 bids won, with an average price of 4.48 cents per kilowatt-hour, down from 4.79 cents in the previous round. Bavaria won by far the most capacity (704 megawatts).",
+    "title": "Germany: large solar farm tender almost twice oversubscribed, prices fall",
+    "why": "Strong competition keeps the cost of new solar power low. Municipalities with suitable land can use solar parks for local income or community energy projects."
+   },
+   {
+    "date": "22 Dec",
+    "full": null,
+    "heat": true,
+    "id": "tasmania-heat-fires",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328"
+    },
+    "summary": "Hobart hit 40°C on Tuesday, its hottest December day in seven years and Tasmania's hottest day since 2020. Most of the island was under a severe heatwave warning, with fire bans, closed national parks and active bushfires on Flinders Island and near Triabunna. A cold front with strong winds and rain was due on Wednesday.",
+    "title": "Hobart reaches 40°C as heat and bushfires hit Tasmania",
+    "why": "Heat now reaches places known for a cool climate. Cities there, as in northern Europe, need heat and fire plans even if extreme heat used to be rare."
+   }
+  ],
+  "note": "A quiet day before Christmas: no new EU funding calls for cities were found. The European Commission has still not announced its state aid approval for Germany's new renewables law; the current approval ends on 31 December.",
+  "overview": "The European Commission has asked for views on its planned European Heatwave Plan, which will cover heat warnings, health, cooling in cities and help for people most at risk. It also proposed giving hydrogen producers more time to meet EU rules on using renewable power, while a new study shows record heat can sometimes be forecast a year ahead.",
+  "weekend": false
+ },
+ {
   "coverage": "Mon 21 – Tue 22 Dec",
   "date": "2026-12-22",
   "generatedAt": "2026-12-22T07:05:00+01:00",

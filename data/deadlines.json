@@ -120,12 +120,28 @@
   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073-Sustainable-aviation-fuels-targeted-revision-and-simplification-of-the-ReFuelEU-Aviation-Regulation_en"
  },
  {
+  "id": "european-heatwave-plan",
+  "date": "2027-01-27",
+  "kind": "Consultation",
+  "note": "European Commission; warnings, health, urban cooling, vulnerable people; support for local authorities",
+  "title": "Call for evidence: European Heatwave Plan",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19936-European-heatwave-plan_en"
+ },
+ {
   "id": "renewable-fuels-certification-feedback",
   "date": "2027-01-28",
   "kind": "Consultation",
   "note": "European Commission, DG Energy",
   "title": "Draft EU rules on sustainability certification of renewable fuels (feedback)",
   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364-Renewable-fuels-sustainability-certification-update-of-implementing-act-_en"
+ },
+ {
+  "id": "hydrogen-rfnbo-rules-feedback",
+  "date": "2027-02-01",
+  "kind": "Consultation",
+  "note": "European Commission, DG Energy; two draft rules, links on the news page",
+  "title": "Draft EU rules on renewable and low-carbon hydrogen (feedback)",
+  "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en"
  },
  {
   "id": "pci-pmi-candidates-consultation",
