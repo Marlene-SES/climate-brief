@@ -112,6 +112,14 @@
   "note": "3 projects, €5–20m each; see Funding & Tenders portal"
  },
  {
+  "id": "kommunalrichtlinie-street-lighting",
+  "date": "2027-01-16",
+  "kind": "Call",
+  "note": "No new requests for outdoor and street lighting from 16 Jan 2027; sports lighting exempt",
+  "title": "Kommunalrichtlinie: last day for street-lighting applications (4.2.1)",
+  "url": "https://www.klimaschutz.de/de/foerderung-der-nki/foerderrichtlinien/kommunalrichtlinie"
+ },
+ {
   "id": "refueleu-aviation-revision",
   "date": "2027-01-25",
   "kind": "Consultation",
@@ -142,6 +150,14 @@
   "note": "European Commission, DG Energy; two draft rules, links on the news page",
   "title": "Draft EU rules on renewable and low-carbon hydrogen (feedback)",
   "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en"
+ },
+ {
+  "id": "innovation-fund-2026-heat-auction",
+  "date": "2027-02-18",
+  "kind": "Call",
+  "note": "Pay-as-bid auction ranked by price per tonne of CO2 saved; closes 17:00 CET",
+  "title": "Innovation Fund 2026 Heat Auction (€1 billion)",
+  "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/innovation-fund-2026-heat-auction_en"
  },
  {
   "id": "pci-pmi-candidates-consultation",

@@ -1,5 +1,126 @@
 [
  {
+  "coverage": "Wed 23 – Thu 24 Dec",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:10:00+01:00",
+  "items": [
+   {
+    "date": "23 Dec",
+    "full": {
+     "label": "AgNes determination and documents (German)",
+     "url": "https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html"
+    },
+    "id": "agnes-grid-fees-reform",
+    "importance": "high",
+    "section": "energy",
+    "source": {
+     "name": "Bundesnetzagentur",
+     "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261223_Agnes.html"
+    },
+    "summary": "The Federal Network Agency (Bundesnetzagentur) has adopted new rules on how grid fees are charged. From 2029, power plants and storage operators will pay a moderate yearly fee based on their capacity, and households that produce their own power will pay a slightly higher fixed charge (expected under €100 a year), but plug-in balcony solar is exempt. Network operators start preparing in January 2027, and fees that change with grid conditions could follow from 2030 at the earliest.",
+    "title": "Germany decides a big reform of electricity grid fees from 2029",
+    "top": true,
+    "why": "Grid fees make up about 30% of household power bills, so the reform affects local energy communities, shared building supply, municipal utilities and household solar plans."
+   },
+   {
+    "date": "22 Dec",
+    "full": {
+     "label": "WMO Global Seasonal Climate Update, Dec 2026 – Feb 2027",
+     "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
+    },
+    "heat": true,
+    "id": "wmo-el-nino-peak-2027",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169045"
+    },
+    "summary": "The World Meteorological Organization (WMO) says the strongest El Niño since modern records began in 1950 is close to its peak and should weaken in early 2027. Its effects on heat, rain and drought will last through 2027. November was the hottest month ever recorded worldwide, and WMO expects 2027 to be hotter than 2026, with above-normal temperatures over almost all land, including southern Europe.",
+    "title": "Record El Niño near its peak; 2027 expected to be even hotter",
+    "why": "Cities should plan for another very hot summer in 2027 and get heat warnings, cooling spaces and health plans ready early."
+   },
+   {
+    "date": "17 Dec",
+    "full": null,
+    "id": "kommunalrichtlinie-2027-limits",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "Nationale Klimaschutzinitiative (klimaschutz.de)",
+     "url": "https://www.klimaschutz.de/de/foerderung-der-nki/foerderrichtlinien/kommunalrichtlinie"
+    },
+    "summary": "From 16 January 2027, the Kommunalrichtlinie (the federal climate grant programme for municipalities) will take no new applications for upgrading outdoor and street lighting; sports-ground lighting is still covered. The reason given is the limited budget of the National Climate Initiative for 2027. Applications sent from 2027 will probably only be approved in the first quarter of 2028.",
+    "title": "Germany: main climate grant for municipalities stops new street-lighting requests",
+    "why": "Municipalities planning LED street-lighting projects should apply before 16 January, and should plan for long waits on other grants under this programme."
+   },
+   {
+    "date": "23 Dec",
+    "full": null,
+    "id": "ank-natural-climate-municipalities-extended",
+    "importance": "high",
+    "section": "funding",
+    "source": {
+     "name": "Brandenburg Ministry of Agriculture, Environment and Consumer Protection",
+     "url": "https://mleuv.brandenburg.de/mleuv/de/aktuelles/presseinformationen/detail/~23-12-2026-foerderung_kommunaler_klimaschutz"
+    },
+    "summary": "The federal grant programme 'Natürlicher Klimaschutz in Kommunen' (natural climate protection in municipalities) has been extended to the end of 2029, so municipalities can keep applying after 2026. It pays 50% of costs, or 80% for financially weak municipalities, for tree planting, nature-friendly green spaces, small natural areas and removing paved surfaces. From 1 January 2027, the development bank KfW only accepts new application confirmations together with an online application; confirmations made by 31 December 2026 are accepted until 31 January 2027.",
+    "title": "Germany: grants for city trees and unsealing continue until 2029",
+    "why": "This updates our earlier note that the programme closes on 31 December: German cities still have a source of money for shade and greening."
+   },
+   {
+    "date": "22 Dec",
+    "full": {
+     "label": "Nature Climate Change paper",
+     "url": "https://www.nature.com/articles/s41558-026-02824-5"
+    },
+    "heat": true,
+    "id": "forest-canopies-slow-warming",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "KU Leuven",
+     "url": "https://ees.kuleuven.be/en/newsflash/tree-canopies-put-the-break-on-climate-change-inside-european-forests"
+    },
+    "summary": "A study led by KU Leuven in Nature Climate Change reconstructed summer temperatures near the forest floor across Europe from 1984 to 2023. In undisturbed forests, maximum summer temperatures rose about 0.30°C per decade, against 0.51°C outside forests. When storms, fires or felling open the canopy, ground-level summer highs jump by about 1.5°C, similar to around 30 years of warming.",
+    "title": "Study: intact forest canopies slow summer warming at ground level by about 40%",
+    "why": "For towns that own forests or urban woodland, keeping the tree canopy closed is a cheap way to keep places cool for people and nature."
+   },
+   {
+    "date": "23 Dec",
+    "full": null,
+    "heat": true,
+    "id": "hannover-lake-cooling",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Scientific Reports",
+     "url": "https://www.nature.com/articles/s41598-026-85429-4"
+    },
+    "summary": "Researchers measured temperature and humidity at 20 points around Hannover's Maschsee lake in summer 2025. Next to built-up areas, the lake cooled the air by about 1.6°C on average during the day, reaching up to about 225 metres inland, while at night it slightly warmed the air. Next to tree-covered areas, the lake gave no extra daytime cooling, because the trees already kept things cool.",
+    "title": "Study: a city lake in Hannover cools streets by day but not at night",
+    "why": "Cities should not count on lakes and ponds alone to cool neighbourhoods; shade from trees and the surrounding land use matter as much."
+   },
+   {
+    "date": "23 Dec",
+    "full": null,
+    "id": "household-energy-prices-oct",
+    "importance": "notable",
+    "section": "energy",
+    "source": {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/christmas-2026-where-inflation-is-hitting-europes-festive-budgets-hardest"
+    },
+    "summary": "Euronews, using the latest official price data, reports that household gas prices in the eurozone were 19.4% higher in October than a year earlier, and electricity 7.8% higher. Gas rose most in Greece (+65%), Belgium (+52%) and Estonia (+50%); electricity rose most in Italy (+37%). Households in Germany and Luxembourg paid less than a year before.",
+    "title": "Household gas prices in the eurozone up almost a fifth in a year",
+    "why": "Rising heating bills this winter increase the risk of energy poverty, especially in southern and eastern countries, and the pressure on local support schemes."
+   }
+  ],
+  "note": "A quiet pre-Christmas day: no new EU laws, votes or consultations were found in the window.",
+  "overview": "Germany's energy regulator has decided a major reform of electricity grid fees, and German cities face changes in two federal grant programmes. New science on El Niño and on cooling from forests and city lakes adds to the heat picture before 2027.",
+  "weekend": false
+ },
+ {
   "coverage": "Tue 22 – Wed 23 Dec",
   "date": "2026-12-23",
   "generatedAt": "2026-12-23T06:58:00+01:00",
