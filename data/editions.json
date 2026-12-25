@@ -1,5 +1,96 @@
 [
  {
+  "coverage": "Thu 24 – Fri 25 Dec",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:47:00+01:00",
+  "items": [
+   {
+    "date": "23 Dec",
+    "full": null,
+    "heat": true,
+    "id": "reuters-europe-heat-deaths",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Reuters special report (via The Express Tribune)",
+     "url": "https://tribune.com.pk/story/2647089/seven-takeaways-from-our-special-report-on-europes-death-toll-from-heat-storms"
+    },
+    "summary": "A Reuters analysis of temperature data and death records from 19 European countries estimates that about 272,000 people died directly or indirectly from heatwaves since 2005, and more than 27,000 a year on average since 2020. Reuters says this is an undercount. A typical place in Europe had about 3 heatwave days a year in the 1960s and about 26 a year in this decade; in summer 2026 the average was 43, and in 11 cities, including Rome, Barcelona and Marseille, heatwaves lasted all 93 summer days. About 94% of those who died were 60 or older.",
+    "title": "Reuters: heatwaves have killed about 272,000 people in Europe since 2005",
+    "top": true,
+    "why": "Heat is now a whole-season problem, not a few bad days. The report points to gaps cities and regions can work on: up to 80% of regular hospital wards in Germany have no air conditioning, and France closed nearly 4,500 public schools in June because of heat."
+   },
+   {
+    "date": "23 Dec",
+    "full": {
+     "label": "Full study (open access)",
+     "url": "https://iopscience.iop.org/article/10.1088/2752-5309/aecd14"
+    },
+    "heat": true,
+    "id": "older-adults-social-housing-heatwave",
+    "importance": "high",
+    "section": "science",
+    "source": {
+     "name": "Environmental Research: Health (IOP Publishing)",
+     "url": "https://iopscience.iop.org/article/10.1088/2752-5309/aecd14"
+    },
+    "summary": "Researchers in Montreal, Canada, measured conditions in the homes of 26 older adults living in social housing (average age 70) during a three-day heatwave in 2024. Indoor temperatures rose by about 1.2°C and humidity by about 13% compared with before the heatwave, and people were about twice as likely to feel uncomfortably hot. Their bodies' measured responses and their behaviour did not change significantly. The study appeared in Environmental Research: Health.",
+    "title": "Study: during a heatwave, older people in social housing felt the heat but did not change their behaviour",
+    "why": "Older residents may not act to protect themselves even when they feel hot. Heat plans for social housing should include checks on residents and cooler indoor spaces, not only warnings."
+   },
+   {
+    "date": "23 Dec",
+    "full": null,
+    "heat": true,
+    "id": "australia-priced-out-of-cooling",
+    "importance": "high",
+    "section": "cities",
+    "source": {
+     "name": "ABC News (Australia)",
+     "url": "https://abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098"
+    },
+    "summary": "An ABC News investigation found that many Australians avoid using air conditioning in heatwaves because they fear high bills; electricity prices rose 25.2% in a year, according to national statistics. About 15,000 homes in four states and territories use prepaid power, and in the Northern Territory customers lose power about once a week. In one remote community, a solar microgrid run by a charity made power much cheaper, and cut-offs became rare.",
+    "title": "Australia: high power prices make people ration air conditioning in heatwaves",
+    "why": "This is summer energy poverty: people who cannot afford to stay cool. European cities can count this risk in their energy poverty and heat plans, and look at local or shared solar to lower cooling costs."
+   },
+   {
+    "date": "23 Dec",
+    "full": null,
+    "heat": true,
+    "id": "rio-heat-alert",
+    "importance": "high",
+    "section": "adaptation",
+    "source": {
+     "name": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/24/brazil039s-rio-issues-high-level-heat-alert-as-temperatures-soar"
+    },
+    "summary": "Rio de Janeiro moved to its second-highest heat alert level on Tuesday, with a 'feels like' temperature of 40–44°C forecast for at least three days in a row and extreme heat expected until Saturday. The city sent alerts to phones. A local meteorology professor said the strong El Niño and global warming make long, intense heatwaves more likely, and that 2026 will likely beat Brazil's 2024 temperature record.",
+    "title": "Rio de Janeiro raises its heat alert to the second-highest level",
+    "why": "Doctors named older people, pregnant women and children as most at risk, and street vendors and delivery workers face long hours in the sun. European cities can plan for the same groups, for example with work-time rules and water points."
+   },
+   {
+    "date": "closes 2 Mar 2027",
+    "full": {
+     "label": "Call document (PDF)",
+     "url": "https://www.euro-access.eu/_media/file/1209_call-fiche_life-2027-cet-enercomfacility_en.pdf"
+    },
+    "id": "life-energy-communities-facility-2027",
+    "importance": "notable",
+    "section": "funding",
+    "source": {
+     "name": "Call document (LIFE-2027-CET-ENERCOMFACILITY, via Euro-Access)",
+     "url": "https://www.euro-access.eu/_media/file/1209_call-fiche_life-2027-cet-enercomfacility_en.pdf"
+    },
+    "summary": "The EU's LIFE programme has a €15 million call to continue the European Energy Communities Facility, which helps energy communities turn project ideas into investments. One project will be funded; at least 70% of the money must go to energy communities as lump sums of up to €60,000 each for investment-ready business plans, along with national helpdesks. Applicants must be groups of at least three organisations from three eligible countries, and the deadline is 2 March 2027 at 17:00 Brussels time.",
+    "title": "EU call to run the next European Energy Communities Facility (€15 million)",
+    "why": "Cities and city networks with energy community experience could join a consortium. Local energy communities can expect a new round of small grants for business plans once the facility starts."
+   }
+  ],
+  "note": "A quiet Christmas Day: no new EU laws, votes, consultations or major reports were found. Some items date from 23 December and were not covered before. The European Commission has still not announced its approval of support under Germany's new renewables law (EEG 2027); the current approval ends on 31 December, and until a new one comes, grid operators may not pay support for new plants that start running from 1 January.",
+  "overview": "A Reuters investigation estimates that heatwaves have killed about 272,000 people in Europe since 2005, and that heat now lasts far longer each summer than it did in the 1960s. Other new reports show how heat hits older people, poorer households who cannot afford cooling, and cities like Rio de Janeiro in the middle of their summer.",
+  "weekend": false
+ },
+ {
   "coverage": "Wed 23 – Thu 24 Dec",
   "date": "2026-12-24",
   "generatedAt": "2026-12-24T07:10:00+01:00",
